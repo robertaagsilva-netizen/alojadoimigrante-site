@@ -82,7 +82,7 @@ footer { font-size: 12px; color: var(--muted); display: grid; gap: 6px; }
   <section class="panel" id="app" aria-live="polite"></section>
   <footer>
     <p class="note"><b>Isto é uma estimativa.</b> As leis mudam e cada caso é um caso. O resultado não diz se você tem ou não tem direito: isso só se confirma analisando os seus documentos.</p>
-    <p>WhatsApp da Loja do Imigrante: <b>+351 935 149 920</b> · A Loja do Imigrante não é escritório de advocacia.</p>
+    <p>WhatsApp da Loja do Imigrante: <b>+34 722 75 84 69</b> · A Loja do Imigrante não é escritório de advocacia.</p>
   </footer>
 </div>
 
@@ -90,7 +90,7 @@ footer { font-size: 12px; color: var(--muted); display: grid; gap: 6px; }
 <script src="/contador/c.js"></script>
 <script>
 const lc = (f, e) => { try { if (window.LC) window.LC[f](e); } catch (_) {} };
-const WA = '351935149920';
+const WA = '34722758469';
 const CHECKLIST_PAY = 'https://buy.stripe.com/4gM8wR3RE3671J93pD0VO0a'; // checklist 9,90 €
 const CONSULTA_PAY = 'https://buy.stripe.com/28E6oJ73QeOPcnNbW90VO0b'; // consultoria 30 min
 
@@ -203,7 +203,7 @@ function renderEnd() {
   app.innerHTML = stepsBar(4) + backBtn() + '<p class="q">' + e.h + '</p><p style="margin:0">' + e.p + '</p>' +
     '<p class="hook">Uma conversa rápida mostra o caminho certo para o seu caso.</p>' +
     '<div class="ctas"><a class="btn primary" href="/consultoria/">Orientação individual de 30 min · 35 €</a>' +
-    '<a class="btn ghost" target="_blank" rel="noopener" href="' + wa('Olá! Usei a calculadora da Loja do Imigrante. ' + e.wa) + '">Falar no Instagram</a>' +
+    '<a class="btn ghost" target="_blank" rel="noopener" href="' + wa('Olá! Usei a calculadora da Loja do Imigrante. ' + e.wa) + '">Falar no WhatsApp</a>' +
     '<button class="btn ghost" id="restart" type="button">Recomeçar</button></div>';
   bindBack(); $('restart').onclick = restart;
 }
@@ -239,7 +239,7 @@ function calc(c) {
       '<p class="note" style="text-align:center">Guia digital de 12 páginas: documentos, formulários, agendamento e taxas. Não substitui análise individual.</p>' +
       '<a class="btn ghost" id="wantor" href="/consultoria/">Prefiro orientação individual de 30 min · 35 €</a>'
     : '<a class="btn primary" id="wantor" href="/consultoria/">Orientação individual de 30 min · 35 €</a>' +
-      '<a class="btn ghost" target="_blank" rel="noopener" href="' + wa(msg + ' Quero ajuda.') + '">Prefiro falar no Instagram</a>');
+      '<a class="btn ghost" target="_blank" rel="noopener" href="' + wa(msg + ' Quero ajuda.') + '">Prefiro falar no WhatsApp</a>');
   if ($('wantck')) $('wantck').addEventListener('click', () => { lc('conta', 'calc_quero_checklist'); });
   if ($('wantor')) $('wantor').addEventListener('click', () => { lc('conta', 'calc_quero_orientacao'); });
 }
