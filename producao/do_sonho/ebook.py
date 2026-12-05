@@ -236,7 +236,7 @@ page("""<span class="eyebrow">Capítulo 10</span><h2>Contactos úteis</h2>
 page("""<span class="eyebrow" style="color:#0F2A22">Travou?</span><h2>A gente ajuda.</h2>
 <p class="lead" style="color:#0F2A22">Na consultoria personalizada da Loja do Imigrante, você recebe o diagnóstico do seu caso, um plano de ação com o caminho mais curto e um checklist feito para você. Também ajudamos com agendamentos e com o pagamento de guias e taxas.</p>
 <div class="price">€95 <span style="font-size:14pt">por consulta</span></div>
-<div class="box" style="background:#fff"><b>Agendar e pagar:</b> alojadoimigrante.com/do-sonho-a-europa<br><b>WhatsApp:</b> +351 935 149 920<br><b>E-mail:</b> alojadoimigrante.pt@gmail.com<br><b>Instagram:</b> @alojadoimigrante.pt</div>
+<div class="box" style="background:#fff"><b>Agendar e pagar:</b> alojadoimigrante.com/do-sonho-a-europa<br><b>WhatsApp:</b> +34 722 75 84 69<br><b>E-mail:</b> contato@alojadoimigrante.com<br><b>Instagram:</b> @alojadoimigrante.pt</div>
 <p class="small" style="color:#0F2A22">A Loja do Imigrante é uma consultoria privada operada por Elos Consentidos Unipessoal Lda (NIPC 515646822). Não somos órgão do governo e não prestamos serviços jurídicos. Os pedidos são feitos nos sites oficiais e as taxas são pagas diretamente às entidades.</p>
 <p class="small" style="color:#0F2A22">Compartilhe este guia com quem está chegando: alojadoimigrante.com/do-sonho-a-europa</p>""", "end")
 
