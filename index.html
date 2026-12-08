@@ -3,147 +3,282 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>A Loja do Imigrante</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Consultoria para viver na Europa e notícias checadas para quem vive fora. Agende pelo WhatsApp.">
+<title>A Loja do Imigrante · Documentos, vistos e trabalho na Europa</title>
+<meta name="description" content="Kits digitais com entrega na hora e serviços para quem quer morar em Portugal ou na Espanha, ou já vive lá. Desde 2019.">
 <meta property="og:title" content="A Loja do Imigrante">
-<meta property="og:description" content="Consultoria para viver na Europa e notícias checadas para quem vive fora. Agende pelo WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@500;700&display=swap">
+<meta property="og:description" content="Kits digitais com entrega na hora e serviços para quem quer morar em Portugal ou na Espanha, ou já vive lá.">
+<meta property="og:image" content="https://alojadoimigrante.com/logo.png">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;800;900&family=JetBrains+Mono:wght@500;700&display=swap">
 <style>
-/* Layout: arquivo de checagens — faixa de marca, filtros e grade de capas verticais; página de vídeo em duas colunas (capa | relato + fontes). */
 :root{
-  --bg:#0c0c0b; --panel:#161614; --line:#2b2a26; --ink:#f3efe4; --mute:#a29d90; --yel:#ffd447;
-  --ok:#8ad49a; --warn:#ffb15c; --bad:#ff7d6e; --info:#cfcabd;
-  --display:"Inter","Helvetica Neue",Arial,sans-serif; --body:"Inter","Helvetica Neue",Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bg:#0c0c0b; --panel:#161614; --panel2:#1d1c19; --line:#2b2a26; --ink:#f3efe4; --mute:#a29d90; --yel:#ffd447;
+  --ok:#8ad49a; --okbg:#0f2418; --okline:#2f6b47; --info:#cfcabd;
+  --display:"Archivo Black","Inter",Arial,sans-serif; --body:"Inter","Helvetica Neue",Arial,sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.top{border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:18px;flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase}
-.brand i{width:12px;height:12px;border-radius:50%;background:var(--yel);display:inline-block}
-.ig{font:700 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--yel)}
-.ig:hover,.ig:focus-visible{text-decoration:underline}
-.hero .wrap{padding-block:48px 28px;display:grid;gap:14px}
-.eyebrow{font:700 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--yel)}
-h1{font:900 clamp(38px,7vw,76px)/.98 var(--display);letter-spacing:-.035em;margin:0;text-wrap:balance}
-h1 em{font-style:normal;color:var(--yel)}
-.lede{max-width:60ch;color:var(--mute);margin:0;font-size:17px}
-.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding-block:4px 26px}
-.chip{font:700 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:11px 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
-.chip[aria-pressed="true"]{background:var(--yel);color:#141414;border-color:var(--yel)}
-.chip:focus-visible,.search:focus-visible,a:focus-visible{outline:2px solid var(--yel);outline-offset:2px}
-.search{flex:1 1 220px;min-width:0;max-width:360px;margin-left:auto;font:500 15px var(--body);color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:11px 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px;padding-bottom:56px}
-.card{display:grid;gap:10px;text-decoration:none;min-width:0}
-.thumb{aspect-ratio:4/5;max-width:100%;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--line);position:relative}
-.thumb img{width:100%;height:100%;object-fit:cover;object-position:50% 38%;display:block;transition:transform .35s ease}
-.card:hover .thumb img{transform:scale(1.03)}
-.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
-.v{display:inline-flex;align-items:center;gap:6px;padding:6px 9px;border-radius:6px;border:1px solid currentColor}
-.v.ok{color:var(--ok)} .v.warn{color:var(--warn)} .v.bad{color:var(--bad)} .v.info{color:var(--info)}
-.card h2{font:800 19px/1.2 var(--display);letter-spacing:-.01em;margin:0;text-wrap:balance}
-.claim{margin:0;font:600 15px/1.4 var(--body);color:var(--ink)}
-.claim span{display:block;font:700 10px/1.6 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.legend{font-size:14px;color:var(--mute);margin:0;max-width:70ch}
-.legend b{color:var(--ink);font-weight:600}
-.hotb{position:absolute;left:10px;top:10px;background:var(--bad);color:#141414;font:800 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;padding:7px 9px;border-radius:6px}
-.hotb.static{position:static;display:inline-block}
-.card.hot .thumb{border-color:var(--bad);box-shadow:0 0 0 2px var(--bad)}
-.chip[data-cat="urgente"]{color:var(--bad);border-color:var(--bad)}
-.chip[data-cat="urgente"][aria-pressed="true"]{background:var(--bad);color:#141414}
-.empty{color:var(--mute);padding-block:24px}
-.foot{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
-.foot .wrap{padding-block:26px;display:grid;gap:6px}
-/* página do vídeo */
-.back{display:inline-block;margin-top:26px;font:700 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mute);text-decoration:none}
-.back:hover{color:var(--ink)}
-.art{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:44px;padding-block:24px 64px;align-items:start}
-.art .thumb{aspect-ratio:9/16;position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px)}
-.art .thumb img{object-position:50% 50%}
-.art h1{font-size:clamp(32px,5vw,54px)}
-.text{min-width:0;display:grid;gap:22px}
-.verdict{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:18px 20px;display:grid;gap:8px}
-.verdict .v{justify-self:start;font:700 12px/1 var(--mono);letter-spacing:.12em}
-.verdict p{margin:0;font-size:17px}
-.body p{margin:0 0 14px;max-width:66ch}
-.body ul{margin:0 0 14px;padding-left:20px;max-width:64ch}
-.body li{margin-bottom:6px}
-.sources{border-top:1px solid var(--line);padding-top:20px}
-.sources h3,.cta h3{font:700 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--yel);margin:0 0 14px}
-.sources ol{margin:0;padding-left:22px;display:grid;gap:10px}
-.sources a{color:var(--ink);text-decoration-color:var(--yel);text-underline-offset:3px;overflow-wrap:anywhere}
-.sources a:hover{color:var(--yel)}
-.sources .host{display:block;font:500 12px/1.4 var(--mono);color:var(--mute);overflow-wrap:anywhere}
-.note{font-size:14px;color:var(--mute);max-width:66ch;margin:0}
-.cta{border:1px solid var(--yel);border-radius:14px;padding:18px 20px}
-.cta p{margin:0 0 12px}
-.btn{display:inline-block;background:var(--yel);color:#141414;font:800 15px/1 var(--display);padding:13px 18px;border-radius:999px;text-decoration:none}
-@media (max-width:760px){.art{grid-template-columns:1fr;gap:22px}.art .thumb{position:static;max-width:300px}.hero .wrap{padding-block:32px 20px}}
-@media (prefers-reduced-motion:reduce){.thumb img{transition:none}}
+a:focus-visible,button:focus-visible{outline:2px solid var(--yel);outline-offset:2px}
+.w{max-width:980px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 
-.hub{max-width:560px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 48px;display:grid;gap:22px}
-.id{display:grid;justify-items:center;text-align:center;gap:12px}
-.id img{width:112px;height:112px;border-radius:50%;background:#fff;box-shadow:0 0 0 4px var(--yel)}
-.id h1{font:900 30px/1.05 var(--display);letter-spacing:-.02em}
-.id p{margin:0;color:var(--mute);max-width:42ch}
-.badge{font:700 11px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--yel)}
-.links{display:grid;gap:12px}
-.lk{display:grid;grid-template-columns:44px minmax(0,1fr) auto;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;border:1px solid var(--line);background:var(--panel);text-decoration:none;transition:border-color .2s,transform .2s}
-.lk:hover{border-color:var(--yel);transform:translateY(-1px)}
-.lk .ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:#22211d;font:800 18px/1 var(--display);color:var(--yel)}
-.lk b{display:block;font:800 17px/1.25 var(--display)}
-.lk small{display:block;color:var(--mute);font-size:13.5px;line-height:1.35}
-.lk .go{font:700 18px/1 var(--mono);color:var(--mute)}
-.lk.main{background:var(--yel);border-color:var(--yel);color:#141414}
-.lk.main .ic{background:#141414}
-.lk.main small,.lk.main .go{color:#3b3a33}
-.sec{font:700 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--yel);margin:10px 0 0}
-.minis{display:grid;gap:10px}
-.mini{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;padding:8px;border-radius:12px;border:1px solid var(--line)}
-.mini img{width:64px;height:80px;object-fit:cover;border-radius:8px}
-.mini span{font:700 15px/1.3 var(--display);min-width:0}
-.mini .v{display:flex;width:max-content;margin-bottom:6px;font:700 10px/1 var(--mono);letter-spacing:.1em;padding:5px 7px}
-.lk.gift{border:2px solid var(--yel);box-shadow:0 0 0 4px rgba(255,212,71,.15)}
-.lk.gift .ic{background:var(--yel);color:#141414}
-.lk.gift b{color:var(--yel)}
-.num{font:500 13px/1.4 var(--mono);color:var(--mute);text-align:center;margin:0}
-.num b{color:var(--ink);user-select:all}
+/* topo */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 12px/1 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.brand img{width:36px;height:36px;border-radius:50%;background:#fff}
+.wa-top{font:700 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:#141414;background:var(--yel);padding:10px 14px;border-radius:999px;white-space:nowrap}
+
+/* hero */
+.hero{padding-block:28px 10px;display:grid;gap:14px}
+.eyebrow{font:700 12px/1.3 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--yel)}
+h1{font:400 clamp(34px,7.4vw,64px)/1 var(--display);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 em{font-style:normal;color:var(--yel)}
+.lede{margin:0;color:var(--mute);font-size:17px;max-width:56ch}
+.ask{margin:18px 0 0;font:800 15px/1.2 var(--body)}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.door{display:grid;gap:4px;justify-items:center;text-align:center;text-decoration:none;padding:16px 8px;border-radius:16px;border:1px solid var(--line);background:var(--panel);transition:border-color .2s,transform .2s}
+.door:hover{border-color:var(--yel);transform:translateY(-2px)}
+.door .f{font-size:30px;line-height:1}
+.door b{font:800 15px/1.2 var(--body)}
+.door small{color:var(--mute);font-size:12.5px;line-height:1.3}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin:6px 0 0;padding:0;list-style:none;font:500 13px/1.4 var(--body);color:var(--mute)}
+.trust li::before{content:"✓ ";color:var(--ok);font-weight:800}
+
+/* garantia */
+.gar{margin-top:26px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;background:var(--okbg);border:1px solid var(--okline);border-radius:16px;padding:16px 18px}
+.gar .sh{font-size:34px;line-height:1}
+.gar b{color:#7ee2a2}
+.gar p{margin:0;font-size:15px}
+
+/* seções */
+section.grp{padding-top:44px;scroll-margin-top:12px}
+.sh2{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:0 0 6px}
+.sh2 h2{font:400 clamp(24px,4.6vw,34px)/1.05 var(--display);margin:0;letter-spacing:-.01em}
+.sh2 .f{font-size:26px}
+.sub{margin:0 0 16px;color:var(--mute);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
+.pc{display:grid;grid-template-rows:auto auto 1fr auto;gap:8px;padding:18px;border-radius:18px;border:1px solid var(--line);background:var(--panel);min-width:0}
+.pc.hot{border-color:var(--yel);box-shadow:0 0 0 1px var(--yel)}
+.tag{justify-self:start;font:700 10.5px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;padding:6px 8px;border-radius:6px;border:1px solid currentColor;color:var(--info)}
+.tag.dig{color:var(--yel)}
+.tag.srv{color:var(--ok)}
+.pc h3{margin:0;font:800 19px/1.2 var(--body);letter-spacing:-.01em;text-wrap:balance}
+.pc p{margin:0;color:var(--mute);font-size:14.5px}
+.pc ul{margin:2px 0 0;padding-left:18px;color:var(--mute);font-size:14px}
+.pc li{margin-bottom:2px}
+.buy{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;flex-wrap:wrap}
+.price{font:800 22px/1 var(--body)}
+.price small{display:block;font:500 11.5px/1.4 var(--mono);color:var(--mute);letter-spacing:.04em}
+.btn{display:inline-block;background:var(--yel);color:#141414;font:800 15px/1 var(--body);padding:13px 18px;border-radius:999px;text-decoration:none;text-align:center}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn:hover{filter:brightness(1.06)}
+.gnote{margin:8px 0 0;font-size:13px;color:#7ee2a2}
+
+/* grátis */
+.free{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.fl{display:grid;grid-template-columns:40px minmax(0,1fr);gap:12px;align-items:center;padding:12px 14px;border-radius:14px;border:1px solid var(--line);text-decoration:none;transition:border-color .2s}
+.fl:hover{border-color:var(--yel)}
+.fl .ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:var(--panel2);font-size:19px}
+.fl b{display:block;font:800 15px/1.25 var(--body)}
+.fl small{display:block;color:var(--mute);font-size:13px;line-height:1.3}
+
+/* contato */
+.talk{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.hours{margin:12px 0 0;font:500 13px/1.5 var(--mono);color:var(--mute)}
+.hours b{color:var(--ink);user-select:all}
+
+/* rodapé */
+.minis{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.mini{display:grid;grid-template-columns:56px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none;padding:8px;border-radius:12px;border:1px solid var(--line)}
+.mini img{width:56px;height:70px;object-fit:cover;border-radius:8px}
+.mini span{font:700 14px/1.3 var(--body);min-width:0}
+.mini .v{display:flex;width:max-content;margin-bottom:6px;font:700 10px/1 var(--mono);letter-spacing:.1em;padding:5px 7px;border-radius:6px;border:1px solid currentColor;color:var(--info)}
+.foot{margin-top:56px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.foot .w{padding-block:28px 40px;display:grid;gap:18px}
+.foot h2{font:700 12px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--yel);margin:0}
+.flinks{display:flex;flex-wrap:wrap;gap:8px 18px}
+.flinks a{color:var(--ink);text-decoration-color:var(--yel);text-underline-offset:3px}
+.legal{font-size:12.5px;line-height:1.5}
+@media (max-width:420px){.door{padding:14px 4px}.door small{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.door,.fl{transition:none}}
 </style>
 </head>
 <body>
-<main class="hub">
-  <section class="id">
-    <img src="logo.png" alt="Logo A Loja do Imigrante">
-    <span class="badge">Desde 2019 · mais de 6 mil pessoas atendidas</span>
-    <h1>A Loja do Imigrante</h1>
-    <p>Consultoria especializada para quem quer viver na Europa, e notícias checadas para quem já vive fora.</p>
+<div class="w">
+  <header class="top">
+    <a class="brand" href="./"><img src="logo.png" alt="">A Loja do Imigrante</a>
+    <a class="wa-top" href="whatsapp.html" target="_blank" rel="noopener" data-c="topo_whatsapp">WhatsApp</a>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">Desde 2019 · Portugal e Espanha</span>
+    <h1>Seus documentos para a Europa, <em>no passo certo.</em></h1>
+    <p class="lede">Kits digitais que chegam na hora e serviços feitos pela nossa equipe, para quem quer se mudar ou já vive em Portugal ou na Espanha.</p>
+    <p class="ask">Onde você está agora?</p>
+    <nav class="doors" aria-label="Escolha o seu caso">
+      <a class="door" href="#brasil" data-c="porta_brasil"><span class="f">🇧🇷</span><b>No Brasil</b><small>quero me mudar</small></a>
+      <a class="door" href="#portugal" data-c="porta_portugal"><span class="f">🇵🇹</span><b>Em Portugal</b><small>já moro aqui</small></a>
+      <a class="door" href="#espanha" data-c="porta_espanha"><span class="f">🇪🇸</span><b>Na Espanha</b><small>já moro aqui</small></a>
+    </nav>
+    <ul class="trust">
+      <li>Pagamento seguro (Stripe)</li>
+      <li>Kits digitais: entrega imediata</li>
+      <li>Atendimento em português</li>
+    </ul>
   </section>
-  <nav class="links" aria-label="Links principais">
-    <a class="lk main" href="servicos/" data-c="servicos"><span class="ic">🎁</span><span><b>ANÁLISE GRÁTIS DE 15 MIN: conte o seu caso</b><small>Passaporte, certidões, apostila, agendamentos, reclamações e diploma · a Loja faz por você</small></span><span class="go">→</span></a>
-    <a class="lk main" href="pedido/" data-c="pedido"><span class="ic">✅</span><span><b>FAZER O MEU PEDIDO: a Loja faz por você</b><small>Residência permanente, NIE, indeferido e reagrupamento · responda e pague em 2 minutos</small></span><span class="go">→</span></a>
-    <a class="lk main" href="contato/" data-c="contato"><span class="ic">✉️</span><span><b>NOVO · FALE CONOSCO: serviços, parcerias e divulgação</b><small>Mande a sua mensagem pelo formulário · respondemos em até 24 horas úteis</small></span><span class="go">→</span></a>
-    <a class="lk gift" href="calculadora.html" data-c="calculadora"><span class="ic">📅</span><span><b>CALCULADORA GRÁTIS: Quando posso pedir?</b><small>Residência permanente, arraigo e nacionalidade espanhola</small></span><span class="go">→</span></a>
-    <a class="lk gift" href="ferramentas/" data-c="ferramentas"><span class="ic">📄</span><span><b>FERRAMENTAS GRÁTIS DE PDF</b><small>Fotos para PDF, juntar, assinar e comprimir · para a AIMA</small></span><span class="go">→</span></a>
-    <a class="lk gift" href="ebook.html"><span class="ic">🎁</span><span><b>E-BOOK GRÁTIS: Pasta do Imigrante</b><small>Checklist de documentos e prazos · baixe agora</small></span><span class="go">→</span></a>
-    <a class="lk main" href="https://buy.stripe.com/28E6oJ73QeOPcnNbW90VO0b" target="_blank" rel="noopener"><span class="ic">◷</span><span><b>Agendar consultoria</b><small>30 min · por chamada · escolha o dia e o horário</small></span><span class="go">↗</span></a>
-    <a class="lk" href="whatsapp.html" target="_blank" rel="noopener"><span class="ic">✆</span><span><b>Tirar dúvidas no WhatsApp</b><small>Fale com a gente antes de agendar</small></span><span class="go">↗</span></a>
-    <a class="lk" href="do-sonho-a-europa/"><span class="ic">★</span><span><b>Guias grátis: Do Sonho à Europa</b><small>Passo a passo de NIF, AIMA, nacionalidade e mais</small></span><span class="go">↗</span></a>
-    <a class="lk" href="checagens/"><span class="ic">✓</span><span><b>Fatos e Fontes dos vídeos</b><small>As fontes de cada vídeo, com links</small></span><span class="go">→</span></a>
-    <a class="lk" href="https://ig.me/m/alojadoimigrante.pt" target="_blank" rel="noopener"><span class="ic">✉</span><span><b>Mandar Direct no Instagram</b><small>@alojadoimigrante.pt</small></span><span class="go">↗</span></a>
-    <a class="lk" href="https://www.threads.net/@alojadoimigrante.pt" target="_blank" rel="noopener"><span class="ic">@</span><span><b>Threads</b><small>@alojadoimigrante.pt</small></span><span class="go">↗</span></a>
-  </nav>
-  <p class="num">WhatsApp: <b>+34 722 75 84 69</b></p>
-  <h2 class="sec">Últimas checagens</h2>
+
+  <aside class="gar" aria-label="Garantia">
+    <span class="sh">🛡️</span>
+    <p><b>Garantia na orientação:</b> se você não sair da chamada com o seu plano de próximos passos por escrito, devolvemos os 35 €. Sem perguntas.</p>
+  </aside>
+
+  <!-- BRASIL -->
+  <section class="grp" id="brasil">
+    <div class="sh2"><span class="f">🇧🇷</span><h2>Está no Brasil e quer se mudar</h2></div>
+    <p class="sub">Comece pelo plano e pela pasta certa. Quem organiza tudo no Brasil chega sem surpresas.</p>
+    <div class="cards">
+      <article class="pc hot">
+        <span class="tag dig">Kit digital · novo</span>
+        <h3>Espanha 2027: do Brasil à Espanha</h3>
+        <ul>
+          <li>Guia de 23 páginas: qual visto serve para você</li>
+          <li>Documentos, apostila, tradução e valores</li>
+          <li>Planilha de orçamento com teste do visto</li>
+          <li>Bônus práticos: primeiros 30 dias</li>
+        </ul>
+        <div class="buy"><span class="price">R$ 49,90<small>pagamento único · acesso na hora</small></span><a class="btn" href="espanha-2027/" data-c="home_espanha2027">Quero o kit</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · a Loja faz</span>
+        <h3>Pasta pronta para o visto</h3>
+        <p>A gente define o visto certo, pede até 3 certidões em inteiro teor, faz a apostila de Haia e revisa a sua pasta inteira.</p>
+        <div class="buy"><span class="price"><small>pagamento em reais · Pix ou cartão</small></span><a class="btn" href="pasta-visto/" data-c="home_pasta">Ver como funciona</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · por chamada</span>
+        <h3>Orientação de 30 minutos</h3>
+        <p>Você conta o seu caso e sai com o caminho certo e os próximos passos por escrito.</p>
+        <div class="buy"><span class="price">35 €<small>descontado se fechar o serviço</small></span><a class="btn" href="consultoria/" data-c="home_orient_br">Agendar</a></div>
+        <p class="gnote">🛡️ Com garantia</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PORTUGAL -->
+  <section class="grp" id="portugal">
+    <div class="sh2"><span class="f">🇵🇹</span><h2>Já mora em Portugal</h2></div>
+    <p class="sub">Residência, AIMA e trabalho. Faça você mesmo com o kit, ou deixe com a gente.</p>
+    <div class="cards">
+      <article class="pc hot">
+        <span class="tag dig">Kit digital</span>
+        <h3>Kit Residência Permanente</h3>
+        <ul>
+          <li>Guia de 12 páginas e lista de documentos</li>
+          <li>Passo a passo do agendamento na AIMA</li>
+          <li>Taxas oficiais verificadas e erros comuns</li>
+        </ul>
+        <div class="buy"><span class="price">9,90 €<small>acesso na hora</small></span><a class="btn" href="checklist/" data-c="home_kitrp">Quero o kit</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag dig">Kit digital</span>
+        <h3>Kit Trabalhar em Portugal</h3>
+        <p>Guia digital para procurar trabalho em Portugal com os documentos em ordem.</p>
+        <div class="buy"><span class="price">9,90 €<small>acesso na hora</small></span><a class="btn" href="kit-trabalho/" data-c="home_kittrab">Comprar</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · a Loja faz</span>
+        <h3>Currículo no modelo português</h3>
+        <p>O seu currículo no formato que as empresas em Portugal e na Europa esperam, feito pela nossa equipe.</p>
+        <div class="buy"><span class="price"><small>1 ou 2 modelos</small></span><a class="btn" href="curriculo/" data-c="home_curriculo">Ver opções</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · a Loja faz</span>
+        <h3>Pedido de residência, NIE ou recurso</h3>
+        <p>Residência permanente, indeferido e reagrupamento familiar. Responda em 2 minutos e a gente cuida do processo.</p>
+        <div class="buy"><span class="price"><small>valor mostrado antes de pagar</small></span><a class="btn" href="pedido/" data-c="home_pedido_pt">Fazer o meu pedido</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · por chamada</span>
+        <h3>Orientação de 30 minutos</h3>
+        <p>Não sabe por onde começar? Numa chamada você sai com o plano por escrito.</p>
+        <div class="buy"><span class="price">35 €<small>descontado se fechar o serviço</small></span><a class="btn" href="consultoria/" data-c="home_orient_pt">Agendar</a></div>
+        <p class="gnote">🛡️ Com garantia</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ESPANHA -->
+  <section class="grp" id="espanha">
+    <div class="sh2"><span class="f">🇪🇸</span><h2>Já mora na Espanha</h2></div>
+    <p class="sub">Arraigo, NIE e nacionalidade. Descubra a sua data e resolva com quem entende.</p>
+    <div class="cards">
+      <article class="pc">
+        <span class="tag">Grátis</span>
+        <h3>Calculadora: quando posso pedir?</h3>
+        <p>Arraigo, residência de longa duração e nacionalidade espanhola. Coloque a data de entrada e veja o seu prazo.</p>
+        <div class="buy"><span class="price"><small>sem cadastro</small></span><a class="btn" href="calculadora.html" data-c="home_calc_es">Calcular</a></div>
+      </article>
+      <article class="pc">
+        <span class="tag srv">Serviço · a Loja faz</span>
+        <h3>Pedido de NIE e processos</h3>
+        <p>NIE, renovação e recursos de indeferido. Conte o seu caso e a gente faz por você.</p>
+        <div class="buy"><span class="price"><small>valor mostrado antes de pagar</small></span><a class="btn" href="pedido/" data-c="home_pedido_es">Fazer o meu pedido</a></div>
+      </article>
+      <article class="pc hot">
+        <span class="tag srv">Serviço · por chamada</span>
+        <h3>Orientação de 30 minutos</h3>
+        <p>Arraigo, reagrupamento, nacionalidade: você sai da chamada sabendo exatamente o que fazer.</p>
+        <div class="buy"><span class="price">35 €<small>descontado se fechar o serviço</small></span><a class="btn" href="consultoria/" data-c="home_orient_es">Agendar</a></div>
+        <p class="gnote">🛡️ Com garantia</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- GRÁTIS -->
+  <section class="grp" id="gratis">
+    <div class="sh2"><h2>Grátis para começar</h2></div>
+    <p class="sub">Ainda está pesquisando? Comece por aqui.</p>
+    <div class="free">
+      <a class="fl" href="servicos/" data-c="servicos"><span class="ic">🎙️</span><span><b>Análise grátis de 15 min</b><small>Mande um áudio contando o seu caso</small></span></a>
+      <a class="fl" href="calculadora.html" data-c="calculadora"><span class="ic">📅</span><span><b>Calculadora de prazos</b><small>Residência, arraigo e nacionalidade</small></span></a>
+      <a class="fl" href="ferramentas/" data-c="ferramentas"><span class="ic">📄</span><span><b>Ferramentas de PDF</b><small>Fotos para PDF, juntar, assinar, comprimir</small></span></a>
+      <a class="fl" href="ebook.html" data-c="ebook"><span class="ic">📘</span><span><b>E-book Pasta do Imigrante</b><small>Checklist de documentos e prazos</small></span></a>
+      <a class="fl" href="do-sonho-a-europa/" data-c="guias"><span class="ic">★</span><span><b>Guias Do Sonho à Europa</b><small>NIF, AIMA, nacionalidade e mais</small></span></a>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="grp" id="contato">
+    <div class="sh2"><h2>Fale com a gente</h2></div>
+    <div class="talk">
+      <a class="fl" href="whatsapp.html" target="_blank" rel="noopener" data-c="whatsapp"><span class="ic">✆</span><span><b>WhatsApp</b><small>Tire dúvidas antes de comprar</small></span></a>
+      <a class="fl" href="https://ig.me/m/alojadoimigrante.pt" target="_blank" rel="noopener" data-c="ig_dm"><span class="ic">✉</span><span><b>Direct no Instagram</b><small>@alojadoimigrante.pt</small></span></a>
+      <a class="fl" href="contato/" data-c="contato"><span class="ic">📝</span><span><b>Formulário</b><small>Serviços, parcerias e divulgação</small></span></a>
+    </div>
+    <p class="hours">WhatsApp: <b>+34 722 75 84 69</b><br>Atendimento: seg. a sex. 14h–16h · sáb. 14h–19h (hora de Espanha)</p>
+  </section>
+</div>
+
+<footer class="foot"><div class="w">
+  <h2>Fatos e Fontes · últimas checagens</h2>
   <div class="minis"><a class="mini" href="checagens/nacionalidade-novas-regras.html"><img src="checagens/capas/nacionalidade-novas-regras.jpg" alt=""><span><b class="v info">i EXPLICADO</b>Nacionalidade: as novas regras</span></a><a class="mini" href="checagens/carta-flavio-presidente-eleito.html"><img src="checagens/capas/carta-flavio-presidente-eleito.jpg" alt=""><span><b class="v info">i NOTÍCIA EXPLICADA</b>A carta de Flávio: &#x27;presidente eleito&#x27;? Até o PL reagiu</span></a><a class="mini" href="checagens/acidente-trem-urda-atualizacao.html"><img src="checagens/capas/acidente-trem-urda-atualizacao.jpg" alt=""><span><b class="v info">i ATUALIZAÇÃO</b>Atualização: acidente de trem em Urda, 68 mortos</span></a></div>
-</main>
-<footer class="foot"><div class="wrap"><span>Loja do Imigrante · conteúdo informativo e apartidário.</span><span>Cada vídeo traz as fontes usadas na pesquisa. Encontrou um erro? Mande uma mensagem no <a href="https://www.instagram.com/alojadoimigrante.pt/" target="_blank" rel="noopener">Instagram</a>.</span></div></footer>
+  <nav class="flinks" aria-label="Mais">
+    <a href="checagens/">Todas as checagens</a>
+    <a href="https://www.instagram.com/alojadoimigrante.pt/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.threads.net/@alojadoimigrante.pt" target="_blank" rel="noopener">Threads</a>
+    <a href="contato/">Parcerias</a>
+  </nav>
+  <p class="legal">A Loja do Imigrante presta consultoria e apoio documental; não é escritório de advocacia e não garante a aprovação de vistos ou processos, que dependem dos órgãos oficiais. Conteúdo informativo e apartidário: cada vídeo traz as fontes usadas.</p>
+</div></footer>
+
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "21872373fe264540a79be1f6ea406933"}'></script><!-- End Cloudflare Web Analytics -->
 <script>window.LC_PAGINA = 'site';</script>
 <script src="/contador/c.js"></script>
-<script>try { LC.contaUmaVez('site_abriu'); } catch (e) {}</script>
+<script>
+try { LC.contaUmaVez('site_abriu'); } catch (e) {}
+</script>
 </body>
 </html>
