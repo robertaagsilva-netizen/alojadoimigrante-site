@@ -1,0 +1,654 @@
+[
+ {
+  "slug": "renovacao-aima-ate-marco-2027",
+  "data": "2026-12-08",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "ATUALIZAÇÃO"
+  ],
+  "urgente": true,
+  "titulo": "AIMA: títulos que vencem até março de 2027 já podem ser renovados",
+  "ticker": "AIMA abre renovação para títulos que vencem até 31 de março de 2027",
+  "chamada": "O Portal de Renovações passou a aceitar quem tem a autorização de residência terminando até 31 de março de 2027. Antes, o limite era dezembro de 2026.",
+  "corpo": [
+   "A AIMA ampliou o Portal de Renovações. Agora podem pedir a renovação online as pessoas com autorização de residência que **termina entre 1 de julho de 2025 e 31 de março de 2027**. Até agora, o portal só aceitava títulos com validade até 31 de dezembro de 2026.",
+   "Quem tem o cartão vencendo **depois de março de 2027 ainda precisa esperar**: a AIMA vai abrindo os meses seguintes aos poucos.",
+   "## Como funciona",
+   "- O pedido é feito online, no Portal de Renovações da AIMA.",
+   "- Pela informação do gov.pt, a renovação da autorização temporária pode ser pedida **a partir de 90 dias antes** do fim da validade e **até 30 dias antes**.",
+   "- Só pode usar o portal quem tem o título **válido ou vencido há menos de 6 meses**.",
+   "- Vencido há mais de 6 meses? Aí é preciso fazer um **novo pedido de autorização de residência**, num balcão da AIMA.",
+   "## Por que isso importa",
+   "Desde o fim do SEF, mais de 374 mil imigrantes ficaram com documentos vencidos por falta de renovação, segundo o DN Brasil. Cada mês que o portal abre é uma chance de colocar os papéis em dia.",
+   "## O que fazer agora",
+   "Olhe a data de validade no seu cartão de residência. Se ela termina até 31 de março de 2027, você já pode pedir. E guarde o comprovativo do pedido."
+  ],
+  "fontes": [
+   [
+    "DN Brasil: Títulos de residência que vencem até março de 2027 já podem ser renovados (08/12/2026)",
+    "https://dnbrasil.dn.pt/ttulos-de-residncia-que-vencem-at-maro-de-2027-j-podem-ser-renovados"
+   ],
+   [
+    "gov.pt: Renovar a autorização de residência",
+    "https://www.gov.pt/servicos/renovar-a-autorizacao-de-residencia"
+   ],
+   [
+    "AIMA: Portal de Renovações",
+    "https://portal-renovacoes.aima.gov.pt/ords/r/aima/aima-pr/pr-home"
+   ]
+  ],
+  "capa": "capas/renovacao-aima-ate-marco-2027.jpg"
+ },
+ {
+  "slug": "nacionalidade-novas-regras",
+  "data": "2026-10-30",
+  "titulo": "Nacionalidade: as novas regras",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/nacionalidade-novas-regras.html",
+  "capa": "../checagens/capas/nacionalidade-novas-regras.jpg"
+ },
+ {
+  "slug": "carta-flavio-presidente-eleito",
+  "data": "2026-10-29",
+  "titulo": "A carta de Flávio: 'presidente eleito'? Até o PL reagiu",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/carta-flavio-presidente-eleito.html",
+  "capa": "../checagens/capas/carta-flavio-presidente-eleito.jpg"
+ },
+ {
+  "slug": "acidente-trem-urda-atualizacao",
+  "data": "2026-10-29",
+  "titulo": "Atualização: acidente de trem em Urda, 68 mortos",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "ATUALIZAÇÃO"
+  ],
+  "urgente": false,
+  "link": "../checagens/acidente-trem-urda-atualizacao.html",
+  "capa": "../checagens/capas/acidente-trem-urda-atualizacao.jpg"
+ },
+ {
+  "slug": "flavio-chegou-miami",
+  "data": "2026-10-28",
+  "titulo": "Agora é oficial: Flávio chegou a Miami, o caminho completo",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/flavio-chegou-miami.html",
+  "capa": "../checagens/capas/flavio-chegou-miami.jpg"
+ },
+ {
+  "slug": "renovacao-aima-janeiro-2027",
+  "data": "2026-10-28",
+  "titulo": "AIMA abriu a renovação: títulos que vencem até janeiro de 2027",
+  "cat": "portugal",
+  "selo": [
+   "ok",
+   "OFICIAL"
+  ],
+  "urgente": false,
+  "link": "../checagens/renovacao-aima-janeiro-2027.html",
+  "capa": "../checagens/capas/renovacao-aima-janeiro-2027.jpg"
+ },
+ {
+  "slug": "acidente-trem-toledo",
+  "data": "2026-10-28",
+  "titulo": "Última hora: acidente de trem em Urda, Toledo",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "NOTÍCIA"
+  ],
+  "urgente": false,
+  "link": "../checagens/acidente-trem-toledo.html",
+  "capa": "../checagens/capas/acidente-trem-toledo.jpg"
+ },
+ {
+  "slug": "demissao-pelo-voto",
+  "data": "2026-10-28",
+  "titulo": "Seus direitos: pode demitir pelo voto?",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "SEUS DIREITOS"
+  ],
+  "urgente": false,
+  "link": "../checagens/demissao-pelo-voto.html",
+  "capa": "../checagens/capas/demissao-pelo-voto.jpg"
+ },
+ {
+  "slug": "ficar-ou-sair-lula-flavio",
+  "data": "2026-10-28",
+  "titulo": "Ficar ou sair? Lula em 2018 x Flávio em 2026",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/ficar-ou-sair-lula-flavio.html",
+  "capa": "../checagens/capas/ficar-ou-sair-lula-flavio.jpg"
+ },
+ {
+  "slug": "montenegro-habitacao-turbulencia",
+  "data": "2026-10-25",
+  "titulo": "Montenegro: \"Portugal não está em turbulência\"? Habitação e os 55 imóveis",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/montenegro-habitacao-turbulencia.html",
+  "capa": "../checagens/capas/montenegro-habitacao-turbulencia.jpg"
+ },
+ {
+  "slug": "cartao-corporativo-lula-bolsonaro",
+  "data": "2026-10-25",
+  "titulo": "Checagem: cartão corporativo, Bolsonaro ou Lula, quem gastou mais?",
+  "cat": "checagem",
+  "selo": [
+   "info",
+   "MESMOS CRITÉRIOS"
+  ],
+  "urgente": false,
+  "link": "../checagens/cartao-corporativo-lula-bolsonaro.html",
+  "capa": "../checagens/capas/cartao-corporativo-lula-bolsonaro.jpg"
+ },
+ {
+  "slug": "flavio-willer-socios",
+  "data": "2026-10-25",
+  "titulo": "Notícia: Flávio e Willer Tomaz eram sócios? PF x defesa",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/flavio-willer-socios.html",
+  "capa": "../checagens/capas/flavio-willer-socios.jpg"
+ },
+ {
+  "slug": "transposicao-sao-francisco",
+  "data": "2026-10-24",
+  "titulo": "Checagem: Bolsonaro levou a água ao Nordeste? Transposição",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "EXAGERADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/transposicao-sao-francisco.html",
+  "capa": "../checagens/capas/transposicao-sao-francisco.jpg"
+ },
+ {
+  "slug": "bolsonaro-falta-de-ar",
+  "data": "2026-10-24",
+  "titulo": "Checagem: Bolsonaro imitou falta de ar? Flávio diz que é fake news",
+  "cat": "checagem",
+  "selo": [
+   "bad",
+   "NÃO É FAKE NEWS"
+  ],
+  "urgente": false,
+  "link": "../checagens/bolsonaro-falta-de-ar.html",
+  "capa": "../checagens/capas/bolsonaro-falta-de-ar.jpg"
+ },
+ {
+  "slug": "pesquisas-quaest-datafolha-2-turno",
+  "data": "2026-10-23",
+  "titulo": "Eleições: Quaest + Datafolha, quem está na frente?",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/pesquisas-quaest-datafolha-2-turno.html",
+  "capa": "../checagens/capas/pesquisas-quaest-datafolha-2-turno.jpg"
+ },
+ {
+  "slug": "bolsonaro-mandou-matar-lula",
+  "data": "2026-10-22",
+  "titulo": "Checagem: \"Bolsonaro mandou matar Lula?\"",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/bolsonaro-mandou-matar-lula.html",
+  "capa": "../checagens/capas/bolsonaro-mandou-matar-lula.jpg"
+ },
+ {
+  "slug": "sigilos-parte-2-tse",
+  "data": "2026-10-22",
+  "titulo": "Notícia: sigilos, parte 2: o que aconteceu no TSE?",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/sigilos-parte-2-tse.html",
+  "capa": "../checagens/capas/sigilos-parte-2-tse.jpg"
+ },
+ {
+  "slug": "lula-aceita-condicoes-sigilos",
+  "data": "2026-10-22",
+  "titulo": "Notícia: Lula aceitou as condições de Flávio para abrir sigilos. E agora? (parte 1)",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/lula-aceita-condicoes-sigilos.html",
+  "capa": "../checagens/capas/lula-aceita-condicoes-sigilos.jpg"
+ },
+ {
+  "slug": "lulinha-entregou-sigilos",
+  "data": "2026-10-21",
+  "titulo": "Notícia: Lulinha entregou os sigilos?",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/lulinha-entregou-sigilos.html",
+  "capa": "../checagens/capas/lulinha-entregou-sigilos.jpg"
+ },
+ {
+  "slug": "lula-flavio-sigilos",
+  "data": "2026-10-20",
+  "titulo": "Notícia: Lula pede para abrir sigilos, com condição",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "NOTÍCIA EXPLICADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/lula-flavio-sigilos.html",
+  "capa": "../checagens/capas/lula-flavio-sigilos.jpg"
+ },
+ {
+  "slug": "icl-flavio-video",
+  "data": "2026-10-21",
+  "titulo": "Checagem: vídeo do ICL contra Flávio, \"abra o sigilo\"",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/icl-flavio-video.html",
+  "capa": "../checagens/capas/icl-flavio-video.jpg"
+ },
+ {
+  "slug": "lula-miliciano-video",
+  "data": "2026-10-20",
+  "titulo": "Checagem: vídeo do Lula \"debate com miliciano\"",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/lula-miliciano-video.html",
+  "capa": "../checagens/capas/lula-miliciano-video.jpg"
+ },
+ {
+  "slug": "google-lula-video",
+  "data": "2026-10-20",
+  "titulo": "Checagem: vídeo \"procura no Google\" contra Lula",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/google-lula-video.html",
+  "capa": "../checagens/capas/google-lula-video.jpg"
+ },
+ {
+  "slug": "raio-x-lula",
+  "data": "2026-10-19",
+  "titulo": "Raio-X do candidato: Lula, 7 casos",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "RAIO-X"
+  ],
+  "urgente": false,
+  "link": "../checagens/raio-x-lula.html",
+  "capa": "../checagens/capas/raio-x-lula.jpg"
+ },
+ {
+  "slug": "raio-x-flavio-bolsonaro",
+  "data": "2026-10-19",
+  "titulo": "Raio-X do candidato: Flávio Bolsonaro, 7 casos",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "RAIO-X"
+  ],
+  "urgente": false,
+  "link": "../checagens/raio-x-flavio-bolsonaro.html",
+  "capa": "../checagens/capas/raio-x-flavio-bolsonaro.jpg"
+ },
+ {
+  "slug": "moro-luchsinger-video",
+  "data": "2026-10-19",
+  "titulo": "Checagem: vídeo do Moro sobre Luchsinger, fato ou acusação?",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/moro-luchsinger-video.html",
+  "capa": "../checagens/capas/moro-luchsinger-video.jpg"
+ },
+ {
+  "slug": "debate-band-lula-flavio",
+  "data": "2026-10-19",
+  "titulo": "Checagem: o que é verdade no debate da Band, Lula x Flávio",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "FRASES CHECADAS"
+  ],
+  "urgente": false,
+  "link": "../checagens/debate-band-lula-flavio.html",
+  "capa": "../checagens/capas/debate-band-lula-flavio.jpg"
+ },
+ {
+  "slug": "cidadania-espanhola-2-anos",
+  "data": "2026-10-18",
+  "titulo": "Checagem: cidadania espanhola em 2 anos sem prova de espanhol?",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "MEIA VERDADE"
+  ],
+  "urgente": false,
+  "link": "../checagens/cidadania-espanhola-2-anos.html",
+  "capa": "../checagens/capas/cidadania-espanhola-2-anos.jpg"
+ },
+ {
+  "slug": "manifestacao-habitacao-lisboa",
+  "data": "2026-10-18",
+  "titulo": "Manifestação: casas e custo de vida em Portugal",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": true,
+  "link": "../checagens/manifestacao-habitacao-lisboa.html",
+  "capa": "../checagens/capas/manifestacao-habitacao-lisboa.jpg"
+ },
+ {
+  "slug": "wagner-moura-terras-raras",
+  "data": "2026-10-18",
+  "titulo": "Checagem: Wagner Moura e as terras raras",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/wagner-moura-terras-raras.html",
+  "capa": "../checagens/capas/wagner-moura-terras-raras.jpg"
+ },
+ {
+  "slug": "janja-parou-de-viajar",
+  "data": "2026-10-18",
+  "titulo": "Checagem: Janja parou de viajar?",
+  "cat": "checagem",
+  "selo": [
+   "bad",
+   "NÃO É VERDADE"
+  ],
+  "urgente": false,
+  "link": "../checagens/janja-parou-de-viajar.html",
+  "capa": "../checagens/capas/janja-parou-de-viajar.jpg"
+ },
+ {
+  "slug": "luchsinger-acusacao-lula",
+  "data": "2026-10-18",
+  "titulo": "Checagem: empresária acusa Lula · o que é fato?",
+  "cat": "checagem",
+  "selo": [
+   "warn",
+   "NÃO PROVADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/luchsinger-acusacao-lula.html",
+  "capa": "../checagens/capas/luchsinger-acusacao-lula.jpg"
+ },
+ {
+  "slug": "brics-eleicao",
+  "data": "2026-10-18",
+  "titulo": "O Brasil vai sair dos BRICS? Prós e contras",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "PRÓS E CONTRAS"
+  ],
+  "urgente": false,
+  "link": "../checagens/brics-eleicao.html",
+  "capa": "../checagens/capas/brics-eleicao.jpg"
+ },
+ {
+  "slug": "checagem-10-mil-reais-imposto",
+  "data": "2026-10-17",
+  "titulo": "Checagem: o vídeo viral dos R$ 10 mil",
+  "cat": "checagem",
+  "selo": [
+   "bad",
+   "CONTA ERRADA"
+  ],
+  "urgente": false,
+  "link": "../checagens/checagem-10-mil-reais-imposto.html",
+  "capa": "../checagens/capas/checagem-10-mil-reais-imposto.jpg"
+ },
+ {
+  "slug": "passaporte-metade-do-preco",
+  "data": "2026-10-17",
+  "titulo": "Passaporte brasileiro pela metade do preço no exterior",
+  "cat": "portugal",
+  "selo": [
+   "ok",
+   "CONFIRMADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/passaporte-metade-do-preco.html",
+  "capa": "../checagens/capas/passaporte-metade-do-preco.jpg"
+ },
+ {
+  "slug": "eleicoes-empate-tecnico",
+  "data": "2026-10-17",
+  "titulo": "Eleições 2026: empate técnico Flávio x Lula no 2º turno",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/eleicoes-empate-tecnico.html",
+  "capa": "../checagens/capas/eleicoes-empate-tecnico.jpg"
+ },
+ {
+  "slug": "brasileiros-em-portugal",
+  "data": "2026-10-17",
+  "titulo": "Brasileiros são quase 1 em cada 3 estrangeiros em Portugal",
+  "cat": "portugal",
+  "selo": [
+   "ok",
+   "DADOS OFICIAIS"
+  ],
+  "urgente": false,
+  "link": "../checagens/brasileiros-em-portugal.html",
+  "capa": "../checagens/capas/brasileiros-em-portugal.jpg"
+ },
+ {
+  "slug": "fim-da-escala-6x1",
+  "data": "2026-10-17",
+  "titulo": "Fim da escala 6x1 explicado em 1 minuto e meio",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/fim-da-escala-6x1.html",
+  "capa": "../checagens/capas/fim-da-escala-6x1.jpg"
+ },
+ {
+  "slug": "urna-eletronica-hackeada",
+  "data": "2026-10-17",
+  "titulo": "A urna eletrônica pode ser hackeada pela internet?",
+  "cat": "checagem",
+  "selo": [
+   "bad",
+   "NÃO É VERDADE"
+  ],
+  "urgente": false,
+  "link": "../checagens/urna-eletronica-hackeada.html",
+  "capa": "../checagens/capas/urna-eletronica-hackeada.jpg"
+ },
+ {
+  "slug": "ozempic-pib-dinamarca",
+  "data": "2026-10-17",
+  "titulo": "O lagarto que ajudou a turbinar o PIB da Dinamarca",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "CURIOSIDADE"
+  ],
+  "urgente": false,
+  "link": "../checagens/ozempic-pib-dinamarca.html",
+  "capa": "../checagens/capas/ozempic-pib-dinamarca.jpg"
+ },
+ {
+  "slug": "segundo-turno-exterior",
+  "data": "2026-10-16",
+  "titulo": "Segundo turno: o que quem mora fora precisa conferir",
+  "cat": "brasil",
+  "selo": [
+   "info",
+   "GUIA"
+  ],
+  "urgente": false,
+  "link": "../checagens/segundo-turno-exterior.html",
+  "capa": "../checagens/capas/segundo-turno-exterior.jpg"
+ },
+ {
+  "slug": "muro-de-berlim",
+  "data": "2026-10-16",
+  "titulo": "A noite em que o Muro de Berlim se abriu",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "HISTÓRIA"
+  ],
+  "urgente": false,
+  "link": "../checagens/muro-de-berlim.html",
+  "capa": "../checagens/capas/muro-de-berlim.jpg"
+ },
+ {
+  "slug": "china-filho-unico",
+  "data": "2026-10-16",
+  "titulo": "China: do filho único aos incentivos",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "CURIOSIDADE"
+  ],
+  "urgente": false,
+  "link": "../checagens/china-filho-unico.html",
+  "capa": "../checagens/capas/china-filho-unico.jpg"
+ },
+ {
+  "slug": "sns-estrangeiros",
+  "data": "2026-10-16",
+  "titulo": "SNS: estrangeiros sem atendimento?",
+  "cat": "portugal",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/sns-estrangeiros.html",
+  "capa": "../checagens/capas/sns-estrangeiros.jpg"
+ },
+ {
+  "slug": "habitacao-porto-lisboa",
+  "data": "2026-10-16",
+  "titulo": "Habitação: o que aconteceu no Porto e em Lisboa",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/habitacao-porto-lisboa.html",
+  "capa": "../checagens/capas/habitacao-porto-lisboa.jpg"
+ },
+ {
+  "slug": "tap-lufthansa",
+  "data": "2026-10-16",
+  "titulo": "TAP e Lufthansa: e a passagem para o Brasil?",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/tap-lufthansa.html",
+  "capa": "../checagens/capas/tap-lufthansa.jpg"
+ },
+ {
+  "slug": "irregular-em-portugal-e-crime",
+  "data": "2026-10-16",
+  "titulo": "Estar irregular em Portugal é crime?",
+  "cat": "portugal",
+  "selo": [
+   "warn",
+   "FALTA CONTEXTO"
+  ],
+  "urgente": false,
+  "link": "../checagens/irregular-em-portugal-e-crime.html",
+  "capa": "../checagens/capas/irregular-em-portugal-e-crime.jpg"
+ },
+ {
+  "slug": "irs-novembro-retencao",
+  "data": "2026-10-16",
+  "titulo": "IRS em novembro: retenção cai pela metade",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "link": "../checagens/irs-novembro-retencao.html",
+  "capa": "../checagens/capas/irs-novembro-retencao.jpg"
+ }
+]
