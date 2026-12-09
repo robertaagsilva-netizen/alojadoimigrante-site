@@ -1,5 +1,52 @@
 [
  {
+  "slug": "salario-minimo-970-2027",
+  "data": "2026-12-09",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Salário mínimo em Portugal deve subir para 970 euros em janeiro",
+  "ticker": "Salário mínimo previsto para 2027 em Portugal: 970 euros brutos",
+  "chamada": "O valor está no acordo de rendimentos e no Orçamento do Estado para 2027. São mais 50 euros por mês, mas o decreto oficial ainda precisa sair.",
+  "corpo": [
+   "O salário mínimo em Portugal deve passar de **920 para 970 euros brutos por mês** a partir de **janeiro de 2027**. É o valor previsto no acordo de rendimentos assinado em 2024 pelo Governo, sindicatos e patrões, e está no relatório do **Orçamento do Estado para 2027**.",
+   "## O que já está certo e o que falta",
+   "- O Orçamento de 2027 foi aprovado no Parlamento em **24 de novembro**, segundo a TVI/IOL.",
+   "- O aumento em si sai por **decreto-lei do Governo**, publicado no Diário da República. Em 2025, isso aconteceu em meados de dezembro. Até hoje, **o decreto de 2027 ainda não foi publicado**.",
+   "- A UGT pedia 1.000 euros e a CGTP 1.100 euros, mas o Governo manteve os **970 euros**.",
+   "## Quanto muda no bolso",
+   "São **mais 50 euros brutos por mês**. Contando os subsídios de férias e de Natal, a TVI/IOL calcula **mais 700 euros brutos no ano**. O valor que cai na conta é menor, porque há o desconto para a Segurança Social.",
+   "## Por que importa para imigrantes",
+   "Muitos brasileiros trabalham em Portugal recebendo o salário mínimo. Além do contracheque, esse valor serve de **referência em vários pedidos**, como comprovar meios de subsistência. Por isso vale acompanhar quando o novo valor passa a valer oficialmente.",
+   "## O que fazer agora",
+   "- Em janeiro, confira no **recibo de vencimento** se o salário base subiu para pelo menos 970 euros (trabalho a tempo inteiro).",
+   "- Se não subir, fale primeiro com o empregador. A ACT (Autoridade para as Condições do Trabalho) recebe queixas.",
+   "- Vamos avisar aqui quando o decreto for publicado."
+  ],
+  "fontes": [
+   [
+    "TVI/IOL: Salários, pensões, rendas e impostos: tudo o que vai mudar em 2027 (09/12/2026)",
+    "https://www.iol.pt/2027/salario-minimo/salarios-pensoes-rendas-e-impostos-tudo-o-que-vai-mudar-nas-carteiras-das-familias-portuguesas-em-2027"
+   ],
+   [
+    "ECO: Salário mínimo nacional vai aumentar para 970 euros em 2027 (08/10/2026)",
+    "https://eco.sapo.pt/2026/10/08/governo-vai-aumentar-salario-minimo-nacional-para-970-euros-em-2027/"
+   ],
+   [
+    "DN/Lusa: Ministra não abre nem fecha a porta a revisão em alta do salário mínimo para 2027 (21/07/2026)",
+    "https://www.dn.pt/política/ministra-no-abre-nem-fecha-a-porta-a-reviso-em-alta-do-salrio-mnimo-para-2027"
+   ],
+   [
+    "gov.pt: Governo aumenta salário mínimo para 920 euros em 2026 (17/12/2025)",
+    "https://portugal.gov.pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026"
+   ]
+  ],
+  "capa": "capas/salario-minimo-970-2027.jpg"
+ },
+ {
   "slug": "renovacao-aima-ate-marco-2027",
   "data": "2026-12-08",
   "cat": "portugal",
