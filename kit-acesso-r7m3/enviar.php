@@ -29,6 +29,7 @@ $c = array(
   'idiomas' => campo('idiomas', 150),
   'cnh' => campo('cnh', 40),
   'sobre' => campo('sobre', 800, true),
+  'compra' => preg_match('/^cs_(live|test)_[A-Za-z0-9]{20,200}$/', campo('s', 210)) ? substr(campo('s', 210), -10) : '',
 );
 if (mb_strlen($c['nome'], 'UTF-8') < 2 || !filter_var($c['email'], FILTER_VALIDATE_EMAIL) || $c['experiencia'] === '' || campo('aceito', 2) !== '1') {
   header('Location: ' . $VOLTA . '#form-card', true, 303); exit;
@@ -53,6 +54,7 @@ $corpo = "Novo pedido de currículo (Kit Trabalhar em Portugal)\n"
   . "Idiomas: " . ($c['idiomas'] !== '' ? $c['idiomas'] : '–') . "\nCarta de condução: " . $c['cnh'] . "\n\n"
   . "Sobre:\n" . ($c['sobre'] !== '' ? $c['sobre'] : '–') . "\n\n"
   . ($c['area'] === 'Outra área' ? "ATENÇÃO: escolheu OUTRA ÁREA, mandar também a lista feita sob pedido.\n\n" : '')
+  . "Compra Stripe (final): " . ($c['compra'] !== '' ? $c['compra'] : '– (abriu sem o link do pagamento)') . "\n"
   . "Data: " . $c['quando'] . " (hora de Portugal)\n"
   . "Para enviar o currículo, é só clicar em Responder: vai direto para " . $c['email'] . ".\n";
 $enc = function ($s) { return '=?UTF-8?B?' . base64_encode($s) . '?='; };
