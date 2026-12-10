@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /do-sonho-a-europa/kit/
 Allow: /
+Disallow: /kit-acesso-r7m3/
