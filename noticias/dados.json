@@ -1,5 +1,58 @@
 [
  {
+  "slug": "espanha-criterio-4-2026",
+  "data": "2026-12-10",
+  "cat": "espanha",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Espanha: Extranjería muda 3 regras após decisão do Supremo",
+  "ticker": "Espanha: antecedentes penais deixam de barrar automaticamente familiares de espanhóis",
+  "chamada": "Novo critério oficial muda a análise para familiares de espanhóis, filhos nascidos na Espanha e trabalho de temporada.",
+  "corpo": [
+   "Em **26 de novembro de 2026**, a Direção-Geral de Gestão Migratória da Espanha assinou o **Critério de Gestão 4/2026**, divulgado no fim de novembro. Ele explica como as repartições de Extranjería devem aplicar o **Regulamento de Extranjería (RD 1155/2024)** depois da **sentença 868/2026 do Tribunal Supremo**, de 8 de julho, que anulou alguns trechos do regulamento.",
+   "## O que mudou",
+   "- **Familiares de espanhóis com antecedentes penais:** ter antecedentes **não é mais, por si só, motivo automático para negar** o pedido. A repartição precisa analisar **caso a caso**. Isso vale para os familiares do artigo 94, como parceiro de união estável (pareja estable), filhos de espanhol de origem e outros familiares a cargo.",
+   "- **Filhos nascidos na Espanha:** antes, o regulamento exigia que a criança **nunca tivesse saído do país** desde o nascimento. Agora, **uma viagem ao exterior não impede automaticamente** a autorização. O que conta é a **residência habitual na Espanha** desde o nascimento, e as ausências temporárias e justificadas são avaliadas caso a caso.",
+   "- **Trabalho de temporada:** as **ETT (empresas de trabalho temporário)** passam a poder pedir autorizações de residência e trabalho para atividades de temporada, se cumprirem os requisitos.",
+   "## O que não mudou",
+   "- **Não é uma nova regularização** nem uma reforma completa da lei.",
+   "- Antecedentes penais **continuam sendo analisados**. A diferença é que a recusa não pode ser automática.",
+   "- O critério **não diz** o que acontece com pedidos que já foram negados antes. Ele também não traz regra de transição.",
+   "## Por que importa",
+   "Muitos brasileiros na Espanha vivem com parceiro espanhol ou têm filhos nascidos lá. Quem teve um pedido travado por uma viagem da criança ou por um antecedente antigo pode ter, agora, uma análise diferente.",
+   "## O que fazer agora",
+   "- Se você tem um pedido **em andamento** nesses casos, guarde provas da **vida habitual na Espanha** (empadronamiento, escola, médico) e das razões de viagens ao exterior.",
+   "- Se o seu pedido **foi negado**, vale conversar com um advogado de extranjería sobre prazos de recurso ou um novo pedido. Não existe reabertura automática.",
+   "- Atenção: na Espanha, o novo governo ainda está em negociação e há propostas de endurecer regras. Vamos acompanhar."
+  ],
+  "fontes": [
+   [
+    "Ministerio de Inclusión: Criterio de Gestión 4/2026 (assinado 26/11/2026)",
+    "https://www.inclusion.gob.es/documents/d/migraciones/report_criterio-4_2026-sts-rloex-def"
+   ],
+   [
+    "ICAM (Colégio da Advocacia de Madrid): Informação de extranjería, semana de 30/11 a 04/12 (02/12/2026)",
+    "https://web.icam.es/informacion-de-interes-en-materia-de-extranjeria-semana-del-30-de-noviembre-al-4-de-diciembre/"
+   ],
+   [
+    "Infomigrante: Extranjería aclaró tres cambios en los permisos (27/11/2026)",
+    "https://infomigrante.es/2026/11/27/extranjeria-nuevos-criterios-residencia-trabajo-noviembre-2026/"
+   ],
+   [
+    "Tradelex: Se publica el criterio de gestión 4/2026 (30/11/2026)",
+    "https://tradelex.com/2026/11/30/se-publica-el-criterio-de-gestion-4-2026-recogiendo-la-nueva-aplicacion-del-reglamento-de-extranjeria-tras-la-sentencia-del-tribunal-supremo/"
+   ],
+   [
+    "La Nación/AFP: Migrantes en España temen que un giro político frene sus permisos (07/12/2026)",
+    "https://lanacion.com.py/mundo/2026/12/07/migrantes-en-espana-temen-que-un-giro-politico-frene-sus-permisos-y-derechos-de-residencia/"
+   ]
+  ],
+  "capa": "capas/espanha-criterio-4-2026.jpg"
+ },
+ {
   "slug": "salario-minimo-970-2027",
   "data": "2026-12-09",
   "cat": "portugal",
