@@ -37,6 +37,6 @@ if ($tem !== $a) sai(403, array('erro' => 'outra', 'area' => $tem, 'nome' => $AR
 $pdf = dirname(__DIR__) . '/listas-protegidas/' . $AREAS[$a][0];
 if (!is_file($pdf)) sai(404, array('erro' => 'arquivo'));
 header('Content-Type: application/pdf');
-header('Content-Disposition: attachment; filename="' . $AREAS[$a][0] . '"');
+header('Content-Disposition: ' . (isset($_GET['ver']) ? 'inline' : 'attachment') . '; filename="' . $AREAS[$a][0] . '"');
 header('Content-Length: ' . filesize($pdf));
 readfile($pdf);

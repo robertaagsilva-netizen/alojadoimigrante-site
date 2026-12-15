@@ -16,26 +16,26 @@
   function aviso(t) { msg.innerHTML = t; msg.style.display = 'block'; }
   function marca(a, nome) {
     btns.forEach(function (b) { if (b.dataset.a === a) { b.classList.add('ldi-minha'); b.querySelector('b').textContent = 'Baixar de novo ↓'; } else b.classList.add('ldi-off'); });
-    aviso('✅ A sua lista: <b>' + nome + '</b>. Pode baixar de novo quando quiser.');
+    aviso('✅ A sua lista: <b>' + nome + '</b>. <a href="' + link(a) + '" style="color:#FFD447;font-weight:800">Toque aqui para abrir a lista</a>. Se não abrir, toque nos 3 pontinhos (⋯) e escolha "Abrir no navegador", ou escreva para contato@alojadoimigrante.com.');
   }
   if (!s) { aviso('Para baixar a sua lista, abra esta página pelo link que apareceu logo após o pagamento. Perdeu o link? Escreva para contato@alojadoimigrante.com com o e-mail da compra.'); btns.forEach(function (b) { b.classList.add('ldi-off'); }); }
   else fetch(API + '?info=1&s=' + encodeURIComponent(s)).then(function (r) { return r.json(); }).then(function (j) { if (j.area) marca(j.area, j.nome); }).catch(function () {});
   var atual = null;
+  // abre o PDF no próprio navegador (funciona também dentro do Instagram/Facebook, onde o download direto falha)
+  function link(a) { return API + '?s=' + encodeURIComponent(s) + '&a=' + a + '&p=' + PAG + '&ver=1'; }
+  function abre(a) { location.href = link(a); }
   function baixa(a, ok) {
     var u = API + '?s=' + encodeURIComponent(s) + '&a=' + a + '&p=' + PAG + (ok ? '&ok=1' : '');
-    return fetch(u).then(function (r) {
+    return fetch(u, { method: 'GET' }).then(function (r) {
       var ct = r.headers.get('Content-Type') || '';
-      if (r.ok && ct.indexOf('pdf') > -1) return r.blob().then(function (bl) {
-        var url = URL.createObjectURL(bl), l = document.createElement('a'); l.href = url; l.download = (btns.filter(function (b) { return b.dataset.a === a; })[0] || {}).dataset.f || 'Lista.pdf';
-        document.body.appendChild(l); l.click(); setTimeout(function () { URL.revokeObjectURL(url); l.remove(); }, 4000); return 'ok';
-      });
+      if (r.ok && ct.indexOf('pdf') > -1) return 'ok';
       return r.json().then(function (j) { return j; });
     });
   }
   btns.forEach(function (b) {
     b.addEventListener('click', function (ev) {
       ev.preventDefault(); if (!s) return;
-      if (b.classList.contains('ldi-minha')) { baixa(b.dataset.a, false); return; }
+      if (b.classList.contains('ldi-minha')) { abre(b.dataset.a); return; }
       atual = b; document.getElementById('ldi-ar').textContent = b.dataset.n; ov.classList.add('on');
     });
   });
@@ -43,7 +43,7 @@
   document.getElementById('ldi-sim').onclick = function () {
     var b = atual; ov.classList.remove('on'); if (!b) return;
     baixa(b.dataset.a, true).then(function (res) {
-      if (res === 'ok') { var n = b.dataset.n; marca(b.dataset.a, n); try { LC.conta('lista_' + b.dataset.a); } catch (e) {} }
+      if (res === 'ok') { var n = b.dataset.n; marca(b.dataset.a, n); try { LC.conta('lista_' + b.dataset.a); } catch (e) {} setTimeout(function () { abre(b.dataset.a); }, 400); }
       else if (res && res.erro === 'outra') marca(res.area, res.nome);
       else aviso('Não foi possível baixar agora. Tente de novo ou escreva para contato@alojadoimigrante.com.');
     }).catch(function () { aviso('Sem ligação à internet? Tente de novo daqui a pouco.'); });
