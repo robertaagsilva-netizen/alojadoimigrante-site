@@ -24,6 +24,11 @@ function v($T, $e) { return isset($T[$e]) ? $T[$e] : 0; }
 function pref($T, $p) { $s = 0; foreach ($T as $e => $n) if (strpos($e, $p) === 0) $s += $n; return $s; }
 
 $L = array(
+  'kitbr_abriu' => 'Abriram a página do Kit Brasil',
+  'kitbr_cta_topo' => 'Clicaram no botão de compra (topo)',
+  'kitbr_cta_fixo' => 'Clicaram no botão de compra (barra fixa)',
+  'kitbr_pagar' => 'Clicaram para pagar (R$ 47)',
+  'kit_acesso_abriu' => 'Abriram a página depois do pagamento',
   'site_abriu' => 'Abriram a página de links (bio)',
   'calc_abriu' => 'Abriram a calculadora',
   'calc_vindo_bio' => '… pelo link curto /calculadora',
@@ -156,7 +161,7 @@ foreach ($cts as $x) {
 ?>
 <p class="note">"Abriram" conta uma vez por visita. Ir para o pagamento não quer dizer que pagou: as vendas confirmadas estão no Stripe.</p>
 <?php
-$grupos = array('Calculadora' => 'calc_', 'Página de links e links curtos' => array('site_', 'link_'), 'Formulário de pedido' => 'pedido_', 'Ferramentas de PDF' => 'ferr_', 'Página do Kit (9,90 €)' => 'ckpag_', 'Página da Orientação (35 €)' => 'orient_', 'Página de Serviços (análise grátis)' => 'serv_', 'Página do Currículo' => 'curr_', 'Fale conosco (formulário de contato)' => 'cont_');
+$grupos = array('Calculadora' => 'calc_', 'Página de links e links curtos' => array('site_', 'link_'), 'Formulário de pedido' => 'pedido_', 'Ferramentas de PDF' => 'ferr_', 'Página do Kit (9,90 €)' => 'ckpag_', 'Página da Orientação (35 €)' => 'orient_', 'Página de Serviços (análise grátis)' => 'serv_', 'Página do Currículo' => 'curr_', 'Fale conosco (formulário de contato)' => 'cont_', 'Kit Trabalhar em Portugal (R$ 47): página de venda' => 'kitbr_', 'Kit: página depois do pagamento e listas baixadas' => array('kit_acesso', 'lista_'), 'Página inicial do site' => array('home_', 'porta_', 'topo_'));
 // origem das visitas (?de=nome nos links das automações)
 $orig = array();
 foreach ($T as $e => $n) { if (preg_match('/^de_([a-z0-9]+)_(.+)$/', $e, $mm)) { $tg = strtoupper($mm[1]); if (!isset($orig[$tg])) $orig[$tg] = array('abriu' => 0, 'mensagem' => 0, 'pagamento' => 0);
@@ -170,6 +175,10 @@ foreach ($grupos as $g => $ps) {
   foreach ($T as $e => $n) { foreach ($ps as $p) if (strpos($e, $p) === 0) { $rows .= '<tr><td>' . htmlspecialchars(isset($L[$e]) ? $L[$e] : str_replace('_', ' ', $e)) . '</td><td class="n">' . $n . '</td></tr>'; } }
   echo '<h2>' . $g . '</h2>' . ($rows ? '<table>' . $rows . '</table>' : '<p class="note">Nada ainda neste período.</p>');
 }
+// tudo o que não entrou em nenhum grupo acima
+$todos = array(); foreach ($grupos as $g => $ps) foreach ((array)$ps as $p) $todos[] = $p; $todos[] = 'de_';
+$rows = ''; foreach ($T as $e => $n) { $ok = false; foreach ($todos as $p) if (strpos($e, $p) === 0) $ok = true; if (!$ok) $rows .= '<tr><td>' . htmlspecialchars(isset($L[$e]) ? $L[$e] : str_replace('_', ' ', $e)) . '</td><td class="n">' . $n . '</td></tr>'; }
+echo '<h2>Outros cliques</h2>' . ($rows ? '<table>' . $rows . '</table>' : '<p class="note">Nada ainda neste período.</p>');
 ?>
 <h2>Dia a dia: calculadora</h2>
 <table><?php $i = 0; foreach ($data as $d => $ev) { if ($i++ >= 14) break;
