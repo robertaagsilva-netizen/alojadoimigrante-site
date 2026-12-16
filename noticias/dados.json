@@ -1,5 +1,58 @@
 [
  {
+  "slug": "espanha-regularizacao-8-meses",
+  "data": "2026-12-16",
+  "cat": "espanha",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Espanha: regularização faz 8 meses. Em que pé estão os pedidos",
+  "ticker": "Espanha: 544.810 pessoas da regularização já estão inscritas na Seguridad Social",
+  "chamada": "Oito meses depois da abertura, ainda não há balanço oficial de quantos pedidos foram aprovados. Veja o que se sabe e o que fazer.",
+  "corpo": [
+   "A **regularização extraordinária** da Espanha completa **oito meses**. Os pedidos abriram em **16 de abril de 2026** e fecharam em **30 de junho**, com **1.174.978 pedidos** registrados, segundo dados do Ministério da Inclusão citados pela imprensa.",
+   "## O que se sabe agora",
+   "- **544.810 pessoas** ligadas à regularização estavam **inscritas (de alta) na Seguridad Social** em 30 de novembro, segundo o Ministério da Inclusão (nota de 2 de dezembro).",
+   "- Desde abril, **621.698 pessoas** do processo chegaram a ficar inscritas pelo menos um dia.",
+   "- **Atenção:** estar inscrito na Seguridad Social **não é a mesma coisa** que ter a resposta final favorável.",
+   "- **Não existe um balanço oficial novo** de quantos pedidos foram aprovados, negados ou ainda estão parados. Os últimos números do governo são do verão.",
+   "## Atrasos e pedidos de documentos",
+   "- Desde o fim de outubro, a unidade que analisa os pedidos passou a pedir **documentos extras** para provar os **5 meses de residência** antes do pedido. Profissionais da área reclamam de pedidos de papéis que já tinham sido entregues.",
+   "- **Digitais e TIE:** as vagas (citas) continuam difíceis. Em Madrid, há atendimento também aos **sábados de manhã** desde dezembro.",
+   "- O acordo com os **Correios (Correos)** foi prorrogado até **30 de dezembro de 2026**, mas isso **não reabre o prazo** para novos pedidos.",
+   "## O que não muda (por enquanto)",
+   "- Quem tem a **autorização provisória** não a perde só porque passaram 3 meses sem resposta, segundo critério da Secretaria de Migrações de 22 de julho.",
+   "- A autorização vale **1 ano a partir da data do pedido**. Os primeiros vencimentos vêm em **2027**, então é bom já pensar no passo seguinte.",
+   "- Após as eleições de 29 de novembro, PP e Vox negociam a formação do governo, e há propostas de mudar as regras de imigração. **Até agora, nenhuma mudança na regularização foi aprovada.** Vamos acompanhar.",
+   "## O que fazer agora",
+   "- Entre com frequência na **sede eletrônica** e no seu e-mail: um **requerimiento** (pedido de documento) tem prazo curto para responder.",
+   "- Guarde cópias de tudo o que você entregou e das provas de residência (empadronamiento, contratos, recibos).",
+   "- Se já tem resolução favorável, procure a **cita para digitais e TIE** o quanto antes.",
+   "- Anote a data do seu pedido: é ela que marca quando a autorização vence."
+  ],
+  "fontes": [
+   [
+    "Ministerio de Inclusión: afiliação à Seguridad Social em novembro (02/12/2026)",
+    "https://www.inclusion.gob.es/w/la-seguridad-social-suma-cerca-de-788.000-afiliados-en-el-ultimo-ano-y-se-mantiene-por-encima-de-los-22-6-millones-en-noviembre"
+   ],
+   [
+    "Infomigrante: La regularización cumple ocho meses (16/12/2026)",
+    "https://infomigrante.es/2026/12/16/regularizacion-ocho-meses-balance/"
+   ],
+   [
+    "Infomigrante: El PP descartó deportaciones masivas... (16/12/2026)",
+    "https://infomigrante.es/2026/12/16/pp-remigracion-deportaciones-masivas-retorno-vox/"
+   ],
+   [
+    "Ministerio de Inclusión: O que é a Regularização Extraordinária",
+    "https://inclusion.gob.es/web/guest/regularizacion"
+   ]
+  ],
+  "capa": "capas/espanha-regularizacao-8-meses.jpg"
+ },
+ {
   "slug": "espanha-criterio-4-2026",
   "data": "2026-12-10",
   "cat": "espanha",
