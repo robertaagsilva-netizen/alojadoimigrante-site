@@ -31,5 +31,17 @@ if (strlen($p['nome']) >= 2 && strlen(preg_replace('/\D/', '', $p['whatsapp'])) 
   $dir = dirname(__DIR__) . '/contador/dados';
   if (!is_dir($dir)) @mkdir($dir, 0755, true);
   @file_put_contents($dir . '/pedidos.jsonl', json_encode($p, JSON_UNESCAPED_UNICODE) . "\n", FILE_APPEND | LOCK_EX);
+  // aviso por e-mail para a Roberta (para nenhum pedido ficar sem resposta)
+  $NOMES = array('rp' => 'Residência permanente 125 €', 'nie' => 'NIE 115 €', 'indef' => 'Indeferido/parado 195 €', 'casam' => 'Registo de casamento', 'reag' => 'Reagrupamento (consultoria 35 €)', 'outro' => 'Outro assunto (consultoria 35 €)');
+  $enc = function ($x) { return '=?UTF-8?B?' . base64_encode($x) . '?='; };
+  $corpo = "Novo pedido pelo site (antes do pagamento)\n\n"
+    . "Serviço: " . $NOMES[$s] . "\nNome: " . $p['nome'] . "\nWhatsApp: " . $p['whatsapp'] . "\nE-mail: " . ($p['email'] !== '' ? $p['email'] : '–')
+    . "\nCidade: " . ($p['cidade'] !== '' ? $p['cidade'] : '–') . "\n1.º título: " . ($p['primeiro_titulo'] !== '' ? $p['primeiro_titulo'] : '–')
+    . " · sem buraco: " . ($p['sem_buraco'] ?: '–') . " · em dia: " . ($p['em_dia'] ?: '–') . " · português: " . ($p['portugues'] ?: '–')
+    . "\n\nO caso:\n" . ($p['caso'] !== '' ? $p['caso'] : '–') . "\n\nData: " . $p['quando'] . " (hora de Portugal)\nA pessoa foi enviada para o pagamento; confirme no Stripe se pagou.\n";
+  $cab = "From: " . $enc('Site Loja do Imigrante') . " <contato@alojadoimigrante.com>\r\n"
+    . (filter_var($p['email'], FILTER_VALIDATE_EMAIL) ? "Reply-To: " . $enc($p['nome']) . " <" . $p['email'] . ">\r\n" : '')
+    . "MIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: 8bit\r\n";
+  @mail('alojadoimigrante.pt@gmail.com', $enc('[PEDIDO] ' . $p['nome'] . ' · ' . $NOMES[$s]), $corpo, $cab, '-fcontato@alojadoimigrante.com');
 }
 header('Location: ' . $PAG[$s], true, 303);
