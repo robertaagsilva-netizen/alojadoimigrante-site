@@ -127,7 +127,7 @@ select{max-width:100%;font:500 15px var(--body);background:var(--bg);color:var(-
       </select></div>
     <div class="idside" id="id-s0">
       <h3>1. Frente</h3>
-      <div class="pick"><button class="btn ghost" type="button">📷 Tirar ou escolher foto da frente</button><input type="file" accept="image/*" data-side="0"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="pick"><button class="btn primary" type="button">📷 Tirar foto</button><input type="file" accept="image/*" capture="environment" data-side="0"></div><div class="pick"><button class="btn ghost" type="button">🖼️ Galeria</button><input type="file" accept="image/*" data-side="0"></div></div>
       <div class="qwork" hidden style="display:grid;gap:8px">
         <p class="hint" style="margin:0">Arraste os 4 cantos amarelos até às pontas do documento.</p>
         <div class="qbox"><canvas></canvas></div>
@@ -136,7 +136,7 @@ select{max-width:100%;font:500 15px var(--body);background:var(--bg);color:var(-
     </div>
     <div class="idside" id="id-s1">
       <h3>2. Verso <small style="font-weight:500;color:var(--mute)">(opcional no passaporte)</small></h3>
-      <div class="pick"><button class="btn ghost" type="button">📷 Tirar ou escolher foto do verso</button><input type="file" accept="image/*" data-side="1"></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="pick"><button class="btn primary" type="button">📷 Tirar foto</button><input type="file" accept="image/*" capture="environment" data-side="1"></div><div class="pick"><button class="btn ghost" type="button">🖼️ Galeria</button><input type="file" accept="image/*" data-side="1"></div></div>
       <div class="qwork" hidden style="display:grid;gap:8px">
         <p class="hint" style="margin:0">Arraste os 4 cantos amarelos até às pontas do documento.</p>
         <div class="qbox"><canvas></canvas></div>
@@ -155,8 +155,8 @@ select{max-width:100%;font:500 15px var(--body);background:var(--bg);color:var(-
   <!-- FOTOS -->
   <section class="panel" id="p-fotos" hidden>
     <h2>Fotos para PDF</h2>
-    <p class="hint">Tire foto de cada página do documento (passaporte, contrato, certidão…). Fotografe numa mesa, com boa luz e sem sombra.</p>
-    <div class="pick"><button class="btn ghost" type="button">+ Escolher ou tirar fotos</button><input type="file" id="f-in" accept="image/*" multiple></div>
+    <p class="hint">Toque em "Tirar foto" uma vez para cada página do documento (passaporte, contrato, certidão…), ou escolha fotos da galeria. Fotografe numa mesa, com boa luz e sem sombra.</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><div class="pick"><button class="btn primary" type="button">📷 Tirar foto</button><input type="file" id="f-cam" accept="image/*" capture="environment"></div><div class="pick"><button class="btn ghost" type="button">🖼️ Galeria</button><input type="file" id="f-in" accept="image/*" multiple></div></div>
     <ul class="files" id="f-list"></ul>
     <button class="btn primary" id="f-go" data-c="fotos_pdf" disabled>Criar PDF</button>
     <p class="status" id="f-st"></p>
@@ -470,13 +470,13 @@ async function setSide(side, file) {
   try {
     const im = await loadImg(file); const c = toCanvas(im, 0);
     ID[side] = { src: im, img: c, rot: 0, q: autoQuad(c) };
-    const box = $('id-s' + side); box.querySelector('.qwork').hidden = false; box.querySelector('.pick button').textContent = '📷 Trocar foto (' + (side ? 'verso' : 'frente') + ')';
+    const box = $('id-s' + side); box.querySelector('.qwork').hidden = false; box.querySelector('.pick button').textContent = '📷 Tirar outra';
     drawQ(side); idUpd(); try { LC.contaUmaVez('ferr_fv_foto'); } catch (e) {}
   } catch (e) { setSt('id-st', 'Não foi possível abrir esta foto. Tente de novo (JPG ou PNG).', true); }
 }
 [0, 1].forEach(side => {
   const box = $('id-s' + side), cv = box.querySelector('.qbox canvas');
-  box.querySelector('input[type=file]').onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) setSide(side, f); };
+  box.querySelectorAll('input[type=file]').forEach(inp => inp.onchange = e => { const f = e.target.files[0]; e.target.value = ''; if (f) setSide(side, f); });
   box.querySelector('[data-rot]').onclick = () => { const s = ID[side]; if (!s) return; s.rot = (s.rot + 90) % 360; s.img = toCanvas(s.src, s.rot); s.q = autoQuad(s.img); drawQ(side); idUpd(); };
   box.querySelector('[data-auto]').onclick = () => { const s = ID[side]; if (!s) return; s.q = autoQuad(s.img); drawQ(side); idUpd(); };
   let drag = -1;
@@ -520,7 +520,7 @@ $('id-go').onclick = async () => {
 
 /* FOTOS -> PDF */
 const fotos = [];
-$('f-in').onchange = e => { fotos.push(...e.target.files); e.target.value = ''; makeList($('f-list'), fotos, fUpd); fUpd(); };
+$('f-in').onchange = $('f-cam').onchange = e => { fotos.push(...e.target.files); e.target.value = ''; makeList($('f-list'), fotos, fUpd); fUpd(); };
 function fUpd() { $('f-go').disabled = !fotos.length; setSt('f-st', fotos.length ? fotos.length + (fotos.length === 1 ? ' foto' : ' fotos') + ' na ordem acima.' : ''); }
 $('f-go').onclick = async () => {
   $('f-go').disabled = true; setSt('f-st', 'A criar o PDF…');
