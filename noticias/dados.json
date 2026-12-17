@@ -1,5 +1,58 @@
 [
  {
+  "slug": "nacionalidade-prova-sem-regras",
+  "data": "2026-12-17",
+  "cat": "portugal",
+  "selo": [
+   "warn",
+   "ATENÇÃO"
+  ],
+  "urgente": false,
+  "titulo": "Nacionalidade: prova ainda sem regras. Cuidado com cursos pagos",
+  "ticker": "Nacionalidade: regulamento promulgado, mas a prova de conhecimentos ainda não tem regras publicadas",
+  "chamada": "Regulamento promulgado, mas a prova ainda não tem regras publicadas. E já há sites vendendo kits de preparação.",
+  "corpo": [
+   "A nova **Lei da Nacionalidade** está em vigor desde **19 de maio de 2026**. Ela passou a exigir, além do português, **conhecimento da cultura, história e instituições portuguesas**. Mas até hoje **ninguém sabe como vai ser a prova**.",
+   "## O que mudou",
+   "- O Governo aprovou o **regulamento** da lei em **29 de outubro**.",
+   "- O Presidente da República **promulgou** esse regulamento no domingo, **13 de dezembro**.",
+   "- Mesmo assim, o texto **ainda não foi publicado no Diário da República**. Por isso, as regras da prova, o formato e os temas **continuam desconhecidos**.",
+   "- Também está previsto um **requisito de rendimentos** (meios de subsistência), mas o **valor ainda não foi divulgado**.",
+   "## Como fica quem quer pedir a nacionalidade",
+   "- Segundo o DN Brasil, **desde 19 de maio a entrega de novos pedidos está parada**, à espera das novas regras.",
+   "- O regulamento também trata da **declaração de adesão aos princípios do Estado de direito democrático** e da **recolha de dados biométricos**.",
+   "- **Não há prazo** conhecido para a publicação no Diário da República.",
+   "## Cuidado com os cursos e kits pagos",
+   "- Já existem **vários sites vendendo kits** de preparação, com guias, simulados e bancos de perguntas, por cerca de **19 a 29 euros**.",
+   "- **Atenção:** como o conteúdo oficial da prova **ainda não foi publicado**, **nenhum curso pode garantir** que as perguntas serão parecidas com as da prova real.",
+   "- Nenhum desses sites é oficial do Governo ou do IRN.",
+   "## O que fazer agora",
+   "- **Não pague** por cursos que prometem \"as perguntas da prova\" antes de sair a regra oficial.",
+   "- Siga as fontes oficiais: **Diário da República**, **justica.gov.pt** e o **IRN**.",
+   "- Vá separando os documentos que já se sabe que serão pedidos (como os comprovantes de residência legal e o certificado de português).",
+   "- Vamos avisar aqui assim que as regras da prova forem publicadas."
+  ],
+  "fontes": [
+   [
+    "Observador: Teste de conhecimentos para a nacionalidade ainda sem regras (17/12/2026)",
+    "https://observador.pt/2026/12/17/teste-de-conhecimentos-para-obtencao-da-nacionalidade-ainda-sem-regras-mas-ja-ha-quem-faca-negocios-com-cursos-de-preparacao-para-a-prova/"
+   ],
+   [
+    "RTP: Presidente da República promulga diploma que regulamenta Lei da Nacionalidade (13/12/2026)",
+    "https://www.rtp.pt/noticias/politica/presidente-da-republica-promulga-diploma-que-regulamenta-lei-da-nacionalidade_n1785165"
+   ],
+   [
+    "DN Brasil: Presidente promulga regulamentação da lei da nacionalidade, mas regras permanecem em segredo (13/12/2026)",
+    "https://dnbrasil.dn.pt/presidente-promulga-regulamentao-da-lei-da-nacionalidade-mas-regras-permanecem-em-segredo"
+   ],
+   [
+    "DN Brasil: Prova para obter nacionalidade impulsiona venda de testes online (15/11/2026)",
+    "https://dnbrasil.dn.pt/prova-para-obter-para-nacionalidade-portuguesa-impulsiona-venda-de-testes-online"
+   ]
+  ],
+  "capa": "capas/nacionalidade-prova-sem-regras.jpg"
+ },
+ {
   "slug": "espanha-regularizacao-8-meses",
   "data": "2026-12-16",
   "cat": "espanha",
