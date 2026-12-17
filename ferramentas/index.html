@@ -88,7 +88,8 @@ select{max-width:100%;font:500 15px var(--body);background:var(--bg);color:var(-
 .idside{display:grid;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px}
 .idside h3{margin:0;font:800 16px var(--body)}
 .qbox{position:relative;border-radius:10px;overflow:hidden;background:#222;touch-action:none}
-.qbox canvas{width:100%;height:auto;display:block}
+.qbox{display:grid;place-items:center}
+.qbox canvas{max-width:100%;max-height:52vh;width:auto;height:auto;display:block}
 .idres{background:#fff;border-radius:8px;padding:8px;display:grid;place-items:center}
 .idres canvas{max-width:100%;height:auto;display:block;border-radius:4px}
 .new{display:inline-block;background:#e0442e;color:#fff;font:800 10px/1 var(--body);letter-spacing:.06em;border-radius:6px;padding:3px 6px;margin-left:6px;vertical-align:middle}
@@ -132,6 +133,7 @@ select{max-width:100%;font:500 15px var(--body);background:var(--bg);color:var(-
         <p class="hint" style="margin:0">Arraste os 4 cantos amarelos até às pontas do documento.</p>
         <div class="qbox"><canvas></canvas></div>
         <div class="row"><button class="btn ghost" type="button" data-rot style="width:auto;padding:8px 14px">↻ Girar</button><button class="btn ghost" type="button" data-auto style="width:auto;padding:8px 14px">✨ Detetar cantos</button></div>
+        <button class="btn primary" type="button" id="id-tov">✔ Frente pronta: agora o verso ↓</button>
       </div>
     </div>
     <div class="idside" id="id-s1">
@@ -489,6 +491,7 @@ async function setSide(side, file) {
 function idDims() { const [mw, mh] = $('id-size').value.split(',').map(Number); const px = 12; return { mw, mh, W: Math.round(mw * px), H: Math.round(mh * px) }; }
 function idUpd() { const ok = !!ID[0]; $('id-go').disabled = !ok; $('id-prev').disabled = !ok; $('id-res').hidden = true;
   setSt('id-st', ok ? (ID[1] ? 'Frente e verso prontos. Confira os cantos e toque em "Criar PDF A4".' : 'Frente pronta. Adicione o verso, ou crie o PDF só com a frente.') : ''); }
+$('id-tov').onclick = () => { const v = $('id-s1'); v.scrollIntoView({ behavior: 'smooth', block: 'start' }); v.style.outline = '2px solid var(--yel)'; setTimeout(() => v.style.outline = '', 1800); };
 $('id-size').onchange = idUpd; $('id-fx').onchange = idUpd;
 function idSides() { const { W, H } = idDims(); return [0, 1].filter(i => ID[i]).map(i => warp(i, W, H)); }
 /* posições em mm na folha A4 (210 x 297): centrado, frente em cima */
