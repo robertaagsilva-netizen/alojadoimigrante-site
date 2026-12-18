@@ -1,5 +1,55 @@
 [
  {
+  "slug": "barometro-imigrantes-aima",
+  "data": "2026-12-18",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "ESTUDO"
+  ],
+  "urgente": false,
+  "titulo": "Estudo: quase metade dos imigrantes avalia mal a AIMA",
+  "ticker": "Barómetro da FFMS: 47,2% dos imigrantes avaliam mal a AIMA e 79% dos brasileiros querem a nacionalidade",
+  "chamada": "Novo barómetro ouviu 1.216 imigrantes em Portugal. AIMA mal avaliada, muita gente sem papéis e 79% dos brasileiros querem a nacionalidade.",
+  "corpo": [
+   "Neste **Dia Internacional dos Migrantes (18 de dezembro)**, a **Fundação Francisco Manuel dos Santos (FFMS)** divulgou o **Barómetro da Imigração**, desta vez com a visão **dos próprios imigrantes**.",
+   "## Como foi feito",
+   "- Foram ouvidos **1.216 adultos estrangeiros** que vivem em Portugal há pelo menos um ano.",
+   "- As entrevistas aconteceram entre **1 de outubro de 2025 e 25 de fevereiro de 2026**.",
+   "- Os grupos incluem **Brasil**, África, subcontinente indiano, países ocidentais, Europa de Leste e China.",
+   "## O que o estudo mostra",
+   "- **AIMA:** **47,2%** avaliam a experiência como **negativa ou muito negativa**. Só **31,6%** avaliam bem.",
+   "- **Documentos:** **37,3%** já tinham pedido a autorização de residência mas **ainda não a tinham**, e **13,3%** nem tinham começado o processo.",
+   "- **Discriminação:** **mais de 70%** dizem já ter sido discriminados alguma vez. A **habitação** é onde isso mais acontece.",
+   "- **Dinheiro:** **53,7%** vivem com **até 1.200 euros líquidos por mês**, e **48,9%** trabalham **abaixo da sua qualificação**.",
+   "- **Ficar em Portugal:** quase **80%** querem a nacionalidade portuguesa. Entre os **brasileiros**, são **79%**, o grupo com a maior percentagem segundo a Euronews.",
+   "- **Relação com os portugueses:** **68%** têm opinião positiva ou muito positiva dos portugueses.",
+   "## Por que importa",
+   "- Os números confirmam o que muita gente sente na pele: **demora e dificuldade com a AIMA**, mesmo para quem já entregou o pedido.",
+   "- E mostram que a maioria quer **ficar e se naturalizar**, num momento em que as **regras da nova prova de nacionalidade ainda não foram publicadas**.",
+   "## O que fazer agora",
+   "- Guarde **todos os comprovativos** do seu pedido (e-mails, recibos, prints do portal). Eles são a sua prova de que o processo está em andamento.",
+   "- Fique atento ao **portal de renovações da AIMA** e aos e-mails da agência.",
+   "- Se sofrer **discriminação** (por exemplo, ao alugar casa), você pode apresentar queixa à **CICDR** (Comissão para a Igualdade e Contra a Discriminação Racial).",
+   "- Para pensar na nacionalidade, vá juntando desde já os comprovativos de **residência legal** e o **certificado de português**."
+  ],
+  "fontes": [
+   [
+    "FFMS: Barómetro da Imigração, a perspetiva dos imigrantes (18/12/2026)",
+    "https://ffms.pt/pt-pt/estudos/barometros/barometro-da-imigracao-perspetiva-dos-imigrantes"
+   ],
+   [
+    "Observador/Lusa: Quase metade dos imigrantes em Portugal avalia a AIMA de forma negativa (18/12/2026)",
+    "https://observador.pt/2026/12/18/quase-metade-dos-imigrantes-em-portugal-avalia-a-aima-de-forma-negativa-e-mais-de-metade-vivem-em-vulnerabilidade-juridica/"
+   ],
+   [
+    "Euronews: Apesar de experiências frequentes de discriminação, imigrantes têm opinião positiva dos portugueses (18/12/2026)",
+    "https://pt.euronews.com/2026/12/18/apesar-de-experiencias-frequentes-de-discriminacao-imigrantes-tem-opiniao-positiva-dos-por"
+   ]
+  ],
+  "capa": "capas/barometro-imigrantes-aima.jpg"
+ },
+ {
   "slug": "nacionalidade-prova-sem-regras",
   "data": "2026-12-17",
   "cat": "portugal",
