@@ -119,15 +119,20 @@ p.note{color:var(--mut);font-size:13px}
 <div class="tabs">
 <?php foreach (array(1 => 'Hoje', 7 => '7 dias', 30 => '30 dias', 400 => 'Tudo') as $d => $t) echo '<a class="' . ($d == $per ? 'on' : '') . '" href="?k=' . htmlspecialchars($k) . '&p=' . $d . '">' . $t . '</a>'; ?>
 </div>
+<h2>Kit Trabalhar em Portugal (R$ 47)</h2>
 <div class="big">
-  <div><b><?= v($T, 'calc_abriu') ?></b><span>abriram a calculadora</span></div>
-  <div><b><?= pref($T, 'calc_resultado_') ?></b><span>chegaram até a data</span></div>
-  <div><b><?= v($T, 'calc_quero_checklist') ?></b><span>viram o preço do checklist</span></div>
-  <div><b><?= v($T, 'calc_pagar_checklist') + v($T, 'link_checklist') ?></b><span>foram para o pagamento do checklist</span></div>
+  <div><b><?= v($T, 'kitbr_abriu') ?></b><span>abriram a página do Kit</span></div>
+  <div><b><?= v($T, 'kitbr_cta_topo') + v($T, 'kitbr_cta_fixo') ?></b><span>clicaram em comprar</span></div>
+  <div><b><?= v($T, 'kitbr_pagar') ?></b><span>foram para o pagamento (Stripe)</span></div>
+  <div><b><?= v($T, 'kit_acesso_abriu') ?></b><span>pagaram e abriram a página do Kit</span></div>
+  <div><b><?= pref($T, 'lista_') ?></b><span>baixaram uma lista</span></div>
+  <div><b><?= v($T, 'orient_comprar') ?></b><span>foram pagar a consultoria 35 €</span></div>
 </div>
+<p class="note">Quem pagou de verdade está no Stripe. "Pagaram e abriram" pode contar a mesma pessoa duas vezes se ela abrir a página de novo.</p>
 <?php
 $pf = __DIR__ . '/dados/pedidos.jsonl'; $ped = array();
 if (is_file($pf)) { foreach (array_reverse(file($pf, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES)) as $ln) { $x = json_decode($ln, true); if (is_array($x)) $ped[] = $x; if (count($ped) >= 60) break; } }
+usort($ped, function ($a, $b) { return strcmp(isset($b['quando']) ? $b['quando'] : '', isset($a['quando']) ? $a['quando'] : ''); });
 $SN = array('rp' => 'Residência permanente 125 €', 'nie' => 'NIE 115 €', 'indef' => 'Indeferido 195 €', 'casam' => 'Registro de casamento no Brasil (WhatsApp)', 'reag' => 'Reagrupamento (consultoria 35 €)', 'outro' => 'Consultoria 35 €');
 $RS = array('sim' => 'sim', 'nao' => 'não', 'nao_sei' => 'não sabe', '' => '–');
 echo '<h2>Pedidos recebidos (' . count($ped) . ')</h2>';
@@ -180,6 +185,13 @@ $todos = array(); foreach ($grupos as $g => $ps) foreach ((array)$ps as $p) $tod
 $rows = ''; foreach ($T as $e => $n) { $ok = false; foreach ($todos as $p) if (strpos($e, $p) === 0) $ok = true; if (!$ok) $rows .= '<tr><td>' . htmlspecialchars(isset($L[$e]) ? $L[$e] : str_replace('_', ' ', $e)) . '</td><td class="n">' . $n . '</td></tr>'; }
 echo '<h2>Outros cliques</h2>' . ($rows ? '<table>' . $rows . '</table>' : '<p class="note">Nada ainda neste período.</p>');
 ?>
+<h2>Calculadora (residência permanente)</h2>
+<div class="big">
+  <div><b><?= v($T, 'calc_abriu') ?></b><span>abriram a calculadora</span></div>
+  <div><b><?= pref($T, 'calc_resultado_') ?></b><span>chegaram até a data</span></div>
+  <div><b><?= v($T, 'calc_quero_checklist') ?></b><span>viram o preço do checklist</span></div>
+  <div><b><?= v($T, 'calc_pagar_checklist') + v($T, 'link_checklist') ?></b><span>foram para o pagamento do checklist</span></div>
+</div>
 <h2>Dia a dia: calculadora</h2>
 <table><?php $i = 0; foreach ($data as $d => $ev) { if ($i++ >= 14) break;
   echo '<tr><td>' . date('d/m', strtotime($d)) . '</td><td class="n">' . (isset($ev['calc_abriu']) ? $ev['calc_abriu'] : 0) . ' abriram · ' . (isset($ev['calc_quero_checklist']) ? $ev['calc_quero_checklist'] : 0) . ' viram preço</td></tr>'; } ?></table>
