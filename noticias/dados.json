@@ -1,5 +1,58 @@
 [
  {
+  "slug": "titulo-residencia-app-gov-pt",
+  "data": "2026-12-19",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "NOVIDADE"
+  ],
+  "urgente": true,
+  "titulo": "Título de residência agora no celular, na app Gov.pt",
+  "ticker": "AIMA: título de residência digital já está na app Gov.pt; faz parte do novo Plano Nacional de Integração",
+  "chamada": "Desde 18 de dezembro, quem tem a residência aprovada pode mostrar o título no telemóvel enquanto espera o cartão físico.",
+  "corpo": [
+   "Nesta **sexta-feira, 18 de dezembro**, o Governo apresentou o **Plano Nacional de Integração**, com **43 medidas**. A primeira que já está a funcionar: o **título de residência digital na app Gov.pt**.",
+   "## O que mudou",
+   "- Segundo a **AIMA**, a nova função **já está disponível** e permite aos estrangeiros **aceder e apresentar o título de residência pelo telemóvel**.",
+   "- O título digital fica disponível **no momento em que a autorização de residência é decidida**, **enquanto o cartão físico está a ser emitido**.",
+   "- O **cartão físico continua a existir**. O digital não acaba com ele.",
+   "- O plano oficial diz que a app garante a **verificação digital da autenticidade e da validade** do documento.",
+   "## O que ainda não está claro",
+   "- As notícias falam em validade como identificação **dentro de Portugal**. **Não há confirmação** de que o título digital sirva para **viajar para fora do país**. Para viajar, use o **cartão físico** (ou o documento que a AIMA indicar).",
+   "- Também **não foi explicado** se quem já tinha a residência aprovada antes ou quem está em **renovação** vê o título na app.",
+   "## O que vem depois",
+   "- O plano prevê uma **área do cidadão estrangeiro na app Gov.pt**, com pedido de **Chave Móvel Digital**, pedido de **NIF, NISS e número de utente**, **estado do processo** e um **assistente virtual em 13 línguas**.",
+   "- O secretário de Estado Rui Armindo Freitas falou em **janeiro** para levar serviços da AIMA à app, mas o plano oficial **não traz datas**. Trate janeiro como **previsão**, não como garantia.",
+   "- Outras medidas do plano: **juízos especializados em imigração** nos tribunais administrativos, um **novo plano de língua e cultura portuguesa** e **incentivos ao regresso voluntário** (valores ainda não divulgados).",
+   "## Por que importa",
+   "- Muita gente espera **meses pelo cartão** depois da aprovação. Ter o título no telemóvel ajuda a **provar a residência** no trabalho, no banco ou num serviço público enquanto o cartão não chega.",
+   "## O que fazer agora",
+   "- **Atualize a app Gov.pt** e confira se tem a **Chave Móvel Digital** ativa.",
+   "- Se a sua residência foi **aprovada agora**, veja na app se o título já aparece.",
+   "- Continue a guardar **todos os comprovativos** do seu processo e desconfie de quem cobra para \"ativar\" o título digital: a função é **gratuita** na app oficial."
+  ],
+  "fontes": [
+   [
+    "Governo de Portugal – Plano Nacional de Integração (PDF oficial), 18/12/2026",
+    "https://portugal.gov.pt/api/media/edge/Project/Portal-do-Governo/Portal-do-Governo/gc25/documentos/20261218-mp-gseapi-plano-nacional-de-integracao-1.pdf"
+   ],
+   [
+    "ECO – Título de residência já está disponível na app Gov.pt, 18/12/2026",
+    "https://eco.sapo.pt/2026/12/18/titulo-de-residencia-para-imigrantes-ja-esta-disponivel-na-app-gov-pt/"
+   ],
+   [
+    "Correio da Manhã/Lusa – Estrangeiros já podem aceder ao título de residência digital, 18/12/2026",
+    "https://www.cmjornal.pt/sociedade/detalhe/cidadaos-estrangeiros-ja-podem-aceder-ao-titulo-de-residencia-digital-no-gov-pt"
+   ],
+   [
+    "CNN Portugal/Lusa – As novas medidas do Governo para a imigração, 18/12/2026",
+    "https://cnnportugal.iol.pt/titulo-de-residencia/gov-pt/titulos-de-residencia-no-telemovel-tribunais-especializados-e-incentivos-ao-regresso-voluntario-as-novas-medidas-do-governo-para-a-imigracao/20261218/6b252cc50cf2c0fc744ba35a"
+   ]
+  ],
+  "capa": "capas/titulo-residencia-app-gov-pt.jpg"
+ },
+ {
   "slug": "barometro-imigrantes-aima",
   "data": "2026-12-18",
   "cat": "portugal",
