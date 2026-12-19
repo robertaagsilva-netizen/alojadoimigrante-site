@@ -51,6 +51,12 @@ a { color: var(--accent); }
   <h1>Espanha 2027: <em>do Brasil à Espanha</em></h1>
   <p class="lead">O kit digital para você descobrir o seu caminho, montar a pasta certa e calcular quanto levar, tudo ainda no Brasil, antes de gastar com passagem.</p>
 
+<div class="vk" style="max-width:340px;margin:16px auto;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.25);background:#000;position:relative">
+<video id="vk" src="video_kit.mp4" poster="video_kit.jpg" playsinline muted autoplay loop preload="metadata" style="width:100%;display:block;aspect-ratio:9/16"></video>
+<button id="vks" type="button" style="position:absolute;left:50%;bottom:14px;transform:translateX(-50%);border:0;border-radius:99px;padding:10px 18px;background:#FFD447;color:#111;font:800 15px system-ui,sans-serif;cursor:pointer">🔊 Toque para ouvir</button>
+</div>
+<script>(function(){var v=document.getElementById('vk'),b=document.getElementById('vks');b.onclick=function(){v.muted=false;v.loop=false;v.currentTime=0;v.play();b.style.display='none';try{LC.conta('e27_video_som')}catch(e){}};})();</script>
+
   <p class="alert"><b>O maior erro de quem vai morar fora:</b> deixar os documentos para depois. Chega lá, falta um papel, e perde tempo e dinheiro.</p>
 
   <div class="card">
