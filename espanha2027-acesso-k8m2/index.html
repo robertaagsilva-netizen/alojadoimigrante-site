@@ -41,6 +41,11 @@ ol.st li::before { content: counter(s); position: absolute; left: 0; top: -2px; 
 footer { color: var(--muted); font-size: 12px; display: grid; gap: 6px; }
 a { color: var(--accent); }
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.frm label{display:block;font-weight:600;font-size:14px;margin:12px 0 4px}.frm label small{font-weight:400;color:var(--muted)}
+.frm input,.frm select,.frm textarea{width:100%;font:16px var(--body);padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#12110f;color:var(--fg)}
+.frm textarea{min-height:96px;resize:vertical}.frm .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.frm .chk input{width:22px;height:22px;flex:none;margin-top:2px}
+.frm button{width:100%;margin-top:16px;border:0;border-radius:12px;padding:15px;background:var(--accent);color:var(--ink);font:800 18px var(--body);cursor:pointer}
+.hp{position:absolute;left:-9999px}#okcv{display:none}
 .dl{display:grid;gap:12px}.dl a.btn{font-size:17px}.dl a.sec{background:transparent;color:var(--accent);border:2px solid var(--accent)}.ok2{margin:0;background:#0f2418;border:1px solid #2f6b47;border-radius:12px;padding:14px 16px;font-size:16px}.ok2 b{color:#7ee2a2}
 </style>
 </head>
@@ -55,7 +60,42 @@ a { color: var(--accent); }
     <a class="btn" data-f="guia" href="Espanha_2027_Guia.pdf" download>📘 Baixar o Guia Espanha 2027 (PDF)</a>
     <a class="btn sec" data-f="bonus" href="Espanha_2027_Bonus_Praticos.pdf" download>🧩 Baixar os Bônus práticos (PDF)</a>
     <a class="btn sec" data-f="planilha" href="Espanha_2027_Planilha_Orcamento.xlsx" download>📊 Baixar a Planilha de orçamento (Excel)</a>
+    <a class="btn sec" data-f="emails" href="Espanha_2027_Curriculo_e_Emails.pdf" download>✉️ Baixar: modelos de e-mail e entrevista em espanhol (PDF)</a>
     <p class="note">A planilha abre no Excel, no Google Planilhas ou no app do celular. Preencha as células amarelas e ela faz a conta sozinha.</p>
+  </div>
+
+  <p class="ok2" id="okcv">✅ <b>Recebemos os seus dados!</b> O seu currículo em espanhol chega no seu e-mail em até <b>2 dias úteis</b>. Se não aparecer, veja também a pasta de spam ou promoções.</p>
+
+  <div class="card frm" id="form-card">
+    <h2>📄 Seu currículo em espanhol, feito por nós</h2>
+    <p class="lead" style="font-size:16px">Preencha com calma. A gente monta o seu currículo <b>em espanhol, no modelo que as empresas da Espanha esperam</b>, e envia no seu e-mail em até 2 dias úteis. Quanto mais detalhes, melhor fica.</p>
+    <form method="post" action="enviar.php" id="f">
+    <input class="hp" type="text" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input type="hidden" name="t" id="t"><input type="hidden" name="s" id="sid">
+    <label>Nome completo</label><input name="nome" required minlength="2" maxlength="80" autocomplete="name">
+    <label>E-mail <small>(é para onde vamos mandar o currículo)</small></label><input name="email" type="email" required maxlength="100" autocomplete="email">
+    <label>WhatsApp com DDD <small>(opcional)</small></label><input name="whatsapp" type="tel" maxlength="25" autocomplete="tel">
+    <label>Área</label>
+    <select name="area" required>
+    <option value="">Escolha…</option>
+    <option>Hotelaria / Limpeza</option><option>Cozinha / Restauração</option><option>Construção</option><option>Cuidador(a) de idosos</option><option>Armazém / Logística</option><option>Comércio / Atendimento</option><option>Ofícios técnicos</option><option>Motorista</option><option>Agricultura</option><option>TI / Tecnologia</option><option>Saúde</option><option>Outra área</option>
+    </select>
+    <label>Profissão ou vaga que procura <small>(ex.: camareira, pedreiro, cozinheiro)</small></label><input name="profissao" required maxlength="80">
+    <label>Cidade e país onde mora hoje</label><input name="cidade" required maxlength="80">
+    <label>Você já está na Espanha? <small>(opcional: ajuda a escrever o currículo certo)</small></label>
+    <select name="situacao"><option value="">Prefiro não dizer</option><option>Ainda estou no Brasil</option><option>Já estou na Espanha, com autorização de trabalho</option><option>Já estou na Espanha, sem autorização de trabalho</option><option>Moro em outro país</option></select>
+    <label>Data de nascimento e nacionalidade</label><input name="nascimento" maxlength="80" placeholder="ex.: 12/03/1990, brasileira">
+    <label>Experiência profissional <small>(empresa, função, de quando a quando e o que fazia, começando pela mais recente)</small></label><textarea name="experiencia" required maxlength="2500"></textarea>
+    <label>Escolaridade <small>(nível e curso)</small></label><input name="escolaridade" maxlength="150">
+    <label>Cursos e certificados</label><textarea name="cursos" maxlength="800"></textarea>
+    <label>Idiomas <small>(e o seu nível de espanhol)</small></label><input name="idiomas" maxlength="150" placeholder="ex.: português nativo, espanhol básico">
+    <label>Carteira de motorista</label>
+    <select name="cnh"><option>Não tenho</option><option>Categoria B (carro)</option><option>Categoria C/D/E (pesados)</option><option>Outra</option></select>
+    <label>Algo mais sobre você <small>(qualidades, disponibilidade, cidade onde quer trabalhar)</small></label><textarea name="sobre" maxlength="800"></textarea>
+    <label class="chk"><input type="checkbox" name="aceito" value="1" required> Autorizo a Loja do Imigrante a usar estes dados apenas para fazer o meu currículo e enviar por e-mail.</label>
+    <button type="submit">Enviar os meus dados</button>
+    </form>
+    <p class="note" style="margin-top:10px">O currículo não garante contratação: quem envia e fala com as empresas é você. Use os modelos de e-mail do PDF acima.</p>
   </div>
 
   <div class="card">
@@ -74,6 +114,8 @@ a { color: var(--accent); }
 <script>
 try { LC.contaUmaVez('e27_acesso'); } catch (e) {}
 document.querySelectorAll('[data-f]').forEach(a => a.addEventListener('click', () => { try { LC.conta('e27_baixou_' + a.dataset.f); } catch (e) {} }));
+document.getElementById('t').value=Date.now();try{document.getElementById('sid').value=new URLSearchParams(location.search).get('s')||'';}catch(e){}
+if(location.search.indexOf('ok=1')>-1){var o=document.getElementById('okcv');o.style.display='block';document.getElementById('form-card').style.display='none';try{LC.conta('e27_cv_enviado')}catch(e){}o.scrollIntoView();}
 document.getElementById('cons').addEventListener('click', () => { try { LC.conta('e27_consultoria'); } catch (e) {} });
 </script>
 </body>
