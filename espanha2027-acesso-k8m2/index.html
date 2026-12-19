@@ -100,6 +100,12 @@ a { color: var(--accent); }
 
   <div class="buy" id="oferta-cons" style="text-align:left">
     <h2 style="margin:0">🎁 Só para quem comprou o kit: fale comigo</h2>
+<div style="max-width:300px;margin:4px auto 14px;border-radius:16px;overflow:hidden;background:#000;position:relative">
+<video id="vp" src="video_parabens.mp4" poster="video_parabens.jpg" playsinline muted autoplay loop preload="metadata" style="width:100%;display:block;aspect-ratio:9/16"></video>
+<button id="vps" type="button" style="position:absolute;left:50%;bottom:12px;transform:translateX(-50%);border:0;border-radius:99px;padding:9px 16px;background:#FFD447;color:#111;font:800 14px system-ui,sans-serif;cursor:pointer">🔊 Toque para ouvir</button>
+</div>
+<script>(function(){var v=document.getElementById('vp'),b=document.getElementById('vps');b.onclick=function(){v.muted=false;v.loop=false;v.currentTime=0;v.play();b.style.display='none';try{LC.conta('ckit_video_es')}catch(e){}};})();</script>
+
     <p class="lead" style="font-size:16px;margin:0">Quer ajuda com o <b>seu</b> caso, de pessoa para pessoa? Faça uma consultoria por videochamada comigo, Roberta. Você sai com o caminho certo e os próximos passos por escrito. <b style="color:var(--accent)">O valor do seu kit já está descontado.</b></p>
     <a class="btn" id="cons" data-c="ckit_30" href="https://buy.stripe.com/eVq6oJ2NA9uvevV8JX0VO0m">👤 Até 2 pessoas · 30 min<br><span style="white-space:nowrap"><s style="opacity:.55">R$ 216</s> R$ 165</span></a>
     <a class="btn" id="ckit60" data-c="ckit_60" href="https://buy.stripe.com/7sYbJ32NA367bjJ0dr0VO0n">👨‍👩‍👧 Família · 1 hora<br><span style="white-space:nowrap"><s style="opacity:.55">R$ 463</s> R$ 410</span></a>
