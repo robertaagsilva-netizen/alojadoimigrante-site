@@ -102,11 +102,20 @@ button{width:100%;margin-top:16px;border:0;border-radius:12px;padding:15px;backg
 </form>
 </div>
 
+<div class="card" id="oferta-cons" style="background:#003D2E;color:#FFF3D6">
+<h2 style="color:#FFD447">🎁 Só para quem comprou o kit: fale comigo</h2>
+<p>Quer ajuda com o <b>seu</b> caso, de pessoa para pessoa? Faça uma consultoria por videochamada comigo, Roberta. Você sai com o caminho certo e os próximos passos por escrito. <b>O valor do seu kit já está descontado.</b></p>
+<a class="btn" style="background:#FFD447;color:#003D2E" data-c="ckit_30" href="https://buy.stripe.com/eVq6oJ2NA9uvevV8JX0VO0m">👤 Até 2 pessoas · 30 min <b style="color:#003D2E"><s style="opacity:.6;font-weight:600">R$ 216</s> R$ 165 →</b></a>
+<a class="btn" id="ckit60" style="background:#FFD447;color:#003D2E;display:none" data-c="ckit_60" href="#">👨‍👩‍👧 Família · 1 hora <b style="color:#003D2E"><s style="opacity:.6;font-weight:600">R$ 463</s> R$ 410 →</b></a>
+<p style="font-size:13px;opacity:.85">Preços normais: 35 € (30 min) e 75 € (1 hora), convertidos em reais. Pix ou cartão. Depois do pagamento você marca o horário (hora de Portugal).</p>
+</div>
+
 <p class="aviso">O kit não garante contratação nem aprovação de visto: quem envia o currículo e fala com as empresas é você. Dúvidas: contato@alojadoimigrante.com</p>
 </div>
 <script>window.LC_PAGINA='kit-acesso';</script><script src="/contador/c.js"></script><script>window.LISTA_PAGINA='kit';</script><script src="/kit-acesso-r7m3/listas.js"></script>
 <script>
 try{LC.contaUmaVez('kit_acesso_abriu')}catch(e){}
+document.querySelectorAll('#oferta-cons [data-c]').forEach(function(a){a.addEventListener('click',function(){try{LC.conta(a.dataset.c)}catch(e){}})});
 document.getElementById('t').value=Date.now();try{document.getElementById('sid').value=new URLSearchParams(location.search).get('s')||localStorage.getItem('ldi_compra')||''}catch(e){}
 if(location.search.indexOf('ok=1')>-1){var o=document.getElementById('ok');o.style.display='block';document.getElementById('form-card').style.display='none';o.scrollIntoView();}
 </script>

@@ -98,10 +98,12 @@ a { color: var(--accent); }
     <p class="note" style="margin-top:10px">O currículo não garante contratação: quem envia e fala com as empresas é você. Use os modelos de e-mail do PDF acima.</p>
   </div>
 
-  <div class="card">
-    <h2>Quer ajuda com o seu caso?</h2>
-    <p class="lead" style="font-size:16px">O guia mostra o caminho. Se você quer alguém olhando o <b>seu</b> caso — qual visto, quais documentos e em que ordem — faça a Orientação individual de 30 minutos, com garantia.</p>
-    <p style="margin:12px 0 0"><a class="btn" id="cons" href="https://alojadoimigrante.com/consultoria">Quero a minha orientação</a></p>
+  <div class="buy" id="oferta-cons" style="text-align:left">
+    <h2 style="margin:0">🎁 Só para quem comprou o kit: fale comigo</h2>
+    <p class="lead" style="font-size:16px;margin:0">Quer ajuda com o <b>seu</b> caso, de pessoa para pessoa? Faça uma consultoria por videochamada comigo, Roberta. Você sai com o caminho certo e os próximos passos por escrito. <b style="color:var(--accent)">O valor do seu kit já está descontado.</b></p>
+    <a class="btn" id="cons" data-c="ckit_30" href="https://buy.stripe.com/eVq6oJ2NA9uvevV8JX0VO0m">👤 Até 2 pessoas · 30 min<br><span style="white-space:nowrap"><s style="opacity:.55">R$ 216</s> R$ 165</span></a>
+    <a class="btn" id="ckit60" data-c="ckit_60" style="display:none" href="#">👨‍👩‍👧 Família · 1 hora<br><span style="white-space:nowrap"><s style="opacity:.55">R$ 463</s> R$ 410</span></a>
+    <p class="note">Preços normais: 35 € (30 min) e 75 € (1 hora), convertidos em reais. Pix ou cartão. Depois do pagamento você marca o horário (hora de Portugal).</p>
   </div>
 
   <footer>
@@ -116,7 +118,7 @@ try { LC.contaUmaVez('e27_acesso'); } catch (e) {}
 document.querySelectorAll('[data-f]').forEach(a => a.addEventListener('click', () => { try { LC.conta('e27_baixou_' + a.dataset.f); } catch (e) {} }));
 document.getElementById('t').value=Date.now();try{document.getElementById('sid').value=new URLSearchParams(location.search).get('s')||'';}catch(e){}
 if(location.search.indexOf('ok=1')>-1){var o=document.getElementById('okcv');o.style.display='block';document.getElementById('form-card').style.display='none';try{LC.conta('e27_cv_enviado')}catch(e){}o.scrollIntoView();}
-document.getElementById('cons').addEventListener('click', () => { try { LC.conta('e27_consultoria'); } catch (e) {} });
+document.querySelectorAll('#oferta-cons [data-c]').forEach(a => a.addEventListener('click', () => { try { LC.conta(a.dataset.c); LC.conta('e27_consultoria'); } catch (e) {} }));
 </script>
 </body>
 </html>
