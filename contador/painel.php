@@ -1,6 +1,6 @@
 <?php
 // Painel do contador. Abre só com a chave certa: painel.php?k=CHAVE
-$HASH = 'dc65ef9573d2dd3d5d7f98a56e618a38ce3c400d35a9ee290a28ec94d411f6cb';
+$HASH = 'c0e88a5fd98a0067b1fbd9d8f27310be35b213e8a33866a16f2b7562d4daf04e';
 $k = isset($_GET['k']) ? $_GET['k'] : '';
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
