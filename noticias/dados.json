@@ -1,5 +1,60 @@
 [
  {
+  "slug": "consulta-advogado-gratis-imigrantes",
+  "data": "2026-12-20",
+  "cat": "portugal",
+  "selo": [
+   "ok",
+   "GRÁTIS"
+  ],
+  "urgente": false,
+  "titulo": "Advogado grátis para imigrantes: consultas já em 9 locais",
+  "ticker": "Ordem dos Advogados e Gulbenkian: consultas jurídicas gratuitas para imigrantes já funcionam em 9 locais; mais em janeiro",
+  "chamada": "Ordem dos Advogados e Gulbenkian oferecem consulta jurídica gratuita a imigrantes. Marque direto com a associação.",
+  "corpo": [
+   "A **Ordem dos Advogados** e a **Fundação Calouste Gulbenkian** têm um projeto de **consultas jurídicas gratuitas para imigrantes**. Segundo o DN Brasil (17/12), o atendimento **já está a funcionar em nove locais**.",
+   "## O que mudou",
+   "- As consultas **já começaram** nestes locais (lista publicada pelo DN Brasil):",
+   "- **Oeiras** – Associação Mundo Feliz",
+   "- **Odemira** – Associação Monte Alegre",
+   "- **Loulé e Albufeira** – Associação Oficina de Planeamento e Participação",
+   "- **Algés** – ADEIGE",
+   "- **Loures** – Star Social",
+   "- **Covilhã** – Associação de Socorros Mútuos Mutualista Covilhanense",
+   "- **Almada** – IN_ACTU_VITAE",
+   "- **Lisboa (Penha de França)** – AMBH",
+   "- Outras **sete entidades** pediram para começar em **janeiro de 2027**, e mais cinco ainda **não têm data**.",
+   "## Como funciona",
+   "- A consulta é **gratuita para o imigrante**: quem paga os advogados é a **Fundação Gulbenkian**.",
+   "- Cada consulta tem **até 45 minutos**. Pode haver **intérprete**, conforme a disponibilidade.",
+   "- O advogado **orienta**: explica a sua situação, ajuda a **preencher formulários** e a escrever **cartas ou requerimentos simples** que você mesmo assina.",
+   "- **Não inclui representação**: o advogado do projeto **não leva o seu processo** à AIMA nem ao tribunal.",
+   "- A **marcação é feita diretamente com cada associação** (site, telefone ou redes sociais), que explica as condições de acesso.",
+   "## Por que importa",
+   "- Com a AIMA ainda lenta e as regras a mudar, muita gente paga caro por informação básica ou cai em **promessas falsas**. Uma consulta séria e gratuita ajuda a **entender o seu caso** antes de gastar dinheiro.",
+   "## O que fazer agora",
+   "- Se mora perto de um destes locais, **contacte a associação** e peça a marcação.",
+   "- Leve **todos os documentos** e comprovativos do seu processo, para aproveitar bem os 45 minutos.",
+   "- **Desconfie** de quem cobra dizendo que é \"a consulta da Ordem\": neste projeto a consulta é **gratuita**.",
+   "- Se precisar de alguém para **acompanhar o processo do início ao fim**, isso já é outro serviço, fora deste projeto."
+  ],
+  "fontes": [
+   [
+    "DN Brasil – Consultas gratuitas para imigrantes com a Ordem dos Advogados já estão disponíveis em nove entidades, 17/12/2026",
+    "https://dnbrasil.dn.pt/consultas-gratuitas-para-imigrantes-com-a-ordem-dos-advogados-j-esto-disponveis-em-nove-entidades"
+   ],
+   [
+    "DN – Ordem dos Advogados abre novas inscrições para gabinetes de atendimento ao imigrante, 22/09/2026",
+    "https://www.dn.pt/sociedade/ordem-dos-advogados-abre-novas-inscries-para-gabinetes-de-atendimento-ao-imigrante"
+   ],
+   [
+    "Ordem dos Advogados – Gulbenkian e Ordem dos Advogados vão atender imigrantes gratuitamente, 30/03/2026",
+    "https://portal.oa.pt/publicacoes/gulbenkian-e-ordem-dos-advogados-vao-atender-imigrantes-gratuitamente/"
+   ]
+  ],
+  "capa": "capas/consulta-advogado-gratis-imigrantes.jpg"
+ },
+ {
   "slug": "titulo-residencia-app-gov-pt",
   "data": "2026-12-19",
   "cat": "portugal",
