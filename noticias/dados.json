@@ -1,5 +1,53 @@
 [
  {
+  "slug": "certidao-tempo-residencia-online",
+  "data": "2026-12-23",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "NOVIDADE"
+  ],
+  "urgente": true,
+  "titulo": "Nacionalidade: certidão de tempo de residência passa a ser só online",
+  "ticker": "AIMA lança plataforma digital para pedir a certidão de contagem do tempo de residência, usada no pedido de nacionalidade",
+  "chamada": "A AIMA anunciou uma plataforma para pedir online a certidão que conta os seus anos de residência legal. O pedido presencial nas Lojas AIMA vai acabar.",
+  "corpo": [
+   "Nesta **terça-feira, 22 de dezembro**, a **AIMA** anunciou em comunicado (divulgado pela Lusa) que já tem **disponível uma plataforma digital** para pedir a **certidão de contagem do tempo de residência legal** em Portugal.",
+   "## O que mudou",
+   "- A certidão é **necessária nos processos de nacionalidade portuguesa**, segundo a AIMA.",
+   "- O pedido e a emissão passam a ser feitos **totalmente online**. A certidão chega em **PDF**, depois de analisada e emitida.",
+   "- Com a plataforma a funcionar, os pedidos passam a ser **exclusivamente online**: **deixa de ser possível pedir nas Lojas AIMA**.",
+   "- Pode pedir **para si** ou **para filhos menores**.",
+   "- O pagamento é feito **por referência**, gerada no fim do pedido.",
+   "## O que ainda não foi dito",
+   "- O comunicado **não diz o valor** da certidão nem o **prazo** para ser emitida.",
+   "- Também **não traz a data exata** em que o pedido presencial deixa de existir.",
+   "## Por que importa",
+   "- Esta contagem é peça-chave para provar os **anos de residência** no pedido de nacionalidade. Em setembro, a **Provedoria de Justiça** relatou que o sistema da AIMA para certificar o tempo de residência ficou **parado cerca de um ano**, o que agravou atrasos nos processos.",
+   "- Um pedido online, em teoria, **evita filas e marcações**. Falta ver na prática se os prazos vão encurtar.",
+   "## O que fazer agora",
+   "- Confira se o seu **e-mail registado na AIMA está atualizado**: é por ele que a AIMA comunica.",
+   "- Separe os dados do seu **título de residência e/ou passaporte**.",
+   "- Use **apenas o endereço oficial** indicado pela AIMA: **certidao.aima.gov.pt**.",
+   "- **Desconfie** de sites ou pessoas que cobram para \"agilizar\" a certidão. O único pagamento oficial é a **referência gerada na própria plataforma**."
+  ],
+  "fontes": [
+   [
+    "CNN Portugal/Lusa – AIMA anuncia plataforma digital para certificar contagem do tempo de residência em Portugal, 22/12/2026",
+    "https://cnnportugal.iol.pt/aima/certidao-de-residencia/aima-anuncia-plataforma-digital-para-certificar-contagem-do-tempo-de-residencia-em-portugal/20261222/6b2a5c410cf22114c912bf09"
+   ],
+   [
+    "Observador/Lusa – AIMA anuncia plataforma digital para certificar contagem do tempo de residência, 22/12/2026",
+    "https://observador.pt/2026/12/22/aima-anuncia-plataforma-digital-para-certificar-contagem-do-tempo-de-residencia-em-portugal/"
+   ],
+   [
+    "DN Brasil – Provedoria: queixas sobre nacionalidade sobem 177% com atrasos agravados por plataforma da AIMA parada, 24/09/2026",
+    "https://dnbrasil.dn.pt/provedoria-queixas-sobre-nacionalidade-sobem-177-com-atrasos-agravados-por-plataforma-da-aima-parada"
+   ]
+  ],
+  "capa": "capas/certidao-tempo-residencia-online.jpg"
+ },
+ {
   "slug": "consulta-advogado-gratis-imigrantes",
   "data": "2026-12-20",
   "cat": "portugal",
