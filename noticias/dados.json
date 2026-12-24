@@ -1,5 +1,56 @@
 [
  {
+  "slug": "espanha-novo-congresso-arraigo",
+  "data": "2026-12-24",
+  "cat": "espanha",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Espanha: novo Congresso não muda o arraigo, por enquanto",
+  "ticker": "Espanha: Cortes tomam posse com maioria PP e Vox, mas regras de arraigo e extranjería seguem as mesmas",
+  "chamada": "O novo Congresso espanhol começou a funcionar em 23 de dezembro, com maioria de PP e Vox. Nenhuma regra de imigração mudou: o arraigo continua valendo.",
+  "corpo": [
+   "Nesta **quarta-feira, 23 de dezembro**, foram constituídas as **Cortes Gerais** da Espanha, saídas das eleições de **29 de novembro**. **PP e Vox juntos têm maioria absoluta** no Congresso, e o Vox passou a ter **52 deputados**.",
+   "## O que mudou (e o que não mudou)",
+   "- A posse do novo Congresso **não altera nenhuma norma** de extranjería, regularização, arraigo ou nacionalidade.",
+   "- O governo de Pedro Sánchez segue **\"en funciones\"** (interino) e ainda **não há data de investidura** de um novo governo.",
+   "- Qualquer mudança precisa ser **aprovada como lei** e publicada no **BOE**, com data de entrada em vigor e regras de transição.",
+   "## O que os partidos propõem",
+   "- Segundo o portal **Infomigrante**, o **PP** propõe limitar o arraigo a **casos excepcionais**, e o **Vox** propõe **acabar com ele**. O eurodeputado do Vox **Jorge Buxadé** repetiu isso nas redes nesta semana.",
+   "- São **propostas de programa e de negociação**, não regras em vigor. PP e Vox ainda negociam um acordo de governo.",
+   "## Por que importa",
+   "- O arraigo é hoje uma das principais portas de regularização na Espanha. Pelos dados oficiais do **Observatório Permanente da Imigração**, havia **512.745 pessoas com autorização por arraigo** em **30 de setembro de 2026**, **36,6% a mais** que um ano antes.",
+   "- Destas, **343.468** estavam inscritas na **Seguridad Social**.",
+   "- Uma troca de maioria **não cancela sozinha** autorizações já concedidas nem processos em andamento.",
+   "## O que fazer agora",
+   "- Se você já tem **TIE por arraigo**, ela continua **válida** até o fim do prazo. Anote a data de **renovação**.",
+   "- Se está juntando documentos para um arraigo, **não pare**: as regras atuais (Reglamento de Extranjería de 2024) seguem valendo.",
+   "- **Desconfie** de vídeos que dizem que \"o arraigo acabou\" ou que \"todas as autorizações serão canceladas\". Isso **não é verdade hoje**.",
+   "- Acompanhe só **fontes oficiais** (BOE e inclusion.gob.es) para saber de mudanças reais."
+  ],
+  "fontes": [
+   [
+    "Infomigrante – España estrena hoy un nuevo Congreso con mayoría de PP y Vox: ¿qué significa para los migrantes?, 23/12/2026",
+    "https://infomigrante.es/2026/12/23/nuevo-congreso-pp-vox-migrantes/"
+   ],
+   [
+    "elDiario.es – El nuevo Congreso echa a andar mientras el PP presiona para un Gobierno de coalición, 22-23/12/2026",
+    "https://www.eldiario.es/politica/nuevo-congreso-echa-andar-pp-presiona-gobierno-coalicion-vox-ve-50_1_13754646.html"
+   ],
+   [
+    "Revista Seg-Social (Ministerio de Inclusión) – El 68% de las personas extranjeras con autorización de residencia por arraigo se incorporan al mercado laboral, 21/12/2026",
+    "https://revista.seg-social.es/-/el-68-de-las-personas-extranjeras-con-autorizaci%C3%B3n-de-residencia-por-arraigo-se-incorporan-al-mercado-laboral"
+   ],
+   [
+    "Infomigrante – Buxadé avisa: acabar con el arraigo, 23/12/2026",
+    "https://infomigrante.es/2026/12/23/buxade-acabar-arraigo-vox-extranjeria/"
+   ]
+  ],
+  "capa": "capas/espanha-novo-congresso-arraigo.jpg"
+ },
+ {
   "slug": "certidao-tempo-residencia-online",
   "data": "2026-12-23",
   "cat": "portugal",
