@@ -1,5 +1,63 @@
 [
  {
+  "slug": "plano-integracao-o-que-ja-vale",
+  "data": "2026-12-25",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Plano de Integração: o que já vale e o que ainda é promessa",
+  "ticker": "Portugal: Plano Nacional de Integração tem 43 medidas, mas só parte já está valendo",
+  "chamada": "O Governo apresentou 43 medidas para imigrantes em Portugal. Veja o que já funciona, o que tem data e o que ainda depende de lei.",
+  "corpo": [
+   "Na **sexta-feira, 18 de dezembro**, o Governo de Portugal apresentou o **Plano Nacional de Integração**, com **43 medidas** para imigrantes. O ministro **António Leitão Amaro** chamou o plano de \"a última etapa da reforma da imigração\".",
+   "As medidas cobrem trabalho, informação, digitalização, saúde, ensino, língua portuguesa e acesso à justiça. Mas **a maioria ainda não tem data** para começar.",
+   "## O que já está valendo",
+   "- **Título de residência no celular**: quem tem a residência aprovada já pode ver o título na **app Gov.pt**, usando a **Chave Móvel Digital**. Ele **não substitui** o cartão físico.",
+   "- **Certidão de tempo de residência online**: a AIMA anunciou o pedido pelo portal, para ajudar quem conta os anos para a nacionalidade.",
+   "## O que tem previsão (sem data exata)",
+   "- **Mais serviços da AIMA na app Gov.pt** (situação do processo, assistente virtual em 13 línguas): previsto para **janeiro**, segundo a revista Sábado.",
+   "- **Novo portal AIMA ONE**, também em app, para pedir, acompanhar e renovar autorizações e reagrupamento familiar: previsto para **2027**, sem dia marcado.",
+   "- **Manual Prático do Imigrante**: as datas divulgadas **não batem** (janeiro, segundo o DN Brasil; primeiro semestre de 2027, segundo Sábado e Euronews).",
+   "- **AIMA Economia e Talento**: atendimento para empresas, investidores e profissionais qualificados, com centros em **Lisboa e Porto** previstos para **2027**.",
+   "- **Reforma das Lojas AIMA**: aos poucos, em **2027 e 2028**.",
+   "## O que ainda é só anúncio",
+   "- **Regularização 360º**: precisa primeiro ser **aprovada como lei** no Parlamento, o que pode levar meses.",
+   "- **Recolha de dados biométricos e exames de saúde antes de viajar**, no país de origem, em parceria com a **OIM**. Ainda **sem data**.",
+   "- **NIF, NISS e número de utente atribuídos automaticamente** após a chegada. Ainda **sem data**.",
+   "- **Novo Programa de Língua e Cultura**, no lugar do Português Língua de Acolhimento. Ainda **sem data**.",
+   "- **Incentivos ao retorno voluntário**, pagos com receitas da AIMA. Sem valores nem data.",
+   "## Por que importa",
+   "- Nada disso muda hoje as regras para pedir ou renovar a sua residência.",
+   "- Desconfie de quem diga que \"já mudou tudo\" ou cobre por \"vaga\" em programas que **ainda não existem**.",
+   "## O que fazer agora",
+   "- Se ainda não tem, ative a **Chave Móvel Digital**: ela é a porta de entrada para os serviços digitais.",
+   "- Instale a **app Gov.pt** e confira se o seu título já aparece lá.",
+   "- Siga os pedidos e renovações **só pelos canais oficiais** (aima.gov.pt e gov.pt)."
+  ],
+  "fontes": [
+   [
+    "Governo de Portugal – Plano Nacional de Integração é a última etapa da reforma da imigração, 18/12/2026",
+    "https://portugal.gov.pt/gc25/comunicacao/noticias/plano-nacional-de-integracao-e-a-ultima-etapa-da-reforma-da-imigracao"
+   ],
+   [
+    "DN Brasil – Plano de integração: as medidas práticas para os imigrantes e quando serão implementadas, 18/12/2026",
+    "https://dnbrasil.dn.pt/plano-de-integrao-as-medidas-prticas-para-os-imigrantes-e-quando-sero-implementadas"
+   ],
+   [
+    "Sábado – Títulos de residência digitais e avaliação pré-partida: em que consiste o plano de integração de imigrantes?, 18/12/2026",
+    "https://www.sabado.pt/descodificadores/detalhe/titulos-de-residencia-digitais-e-avaliacao-pre-partida-em-que-consiste-o-plano-de-integracao-de-imigrantes"
+   ],
+   [
+    "Euronews – Portugal unveils National Integration Plan for migrants, 18/12/2026",
+    "https://www.euronews.com/2026/12/18/portugal-unveils-national-integration-plan-for-migrants-with-medical-tests-and-voluntary-r"
+   ]
+  ],
+  "capa": "capas/plano-integracao-o-que-ja-vale.jpg"
+ },
+ {
   "slug": "espanha-novo-congresso-arraigo",
   "data": "2026-12-24",
   "cat": "espanha",
