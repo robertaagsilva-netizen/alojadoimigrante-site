@@ -1,5 +1,58 @@
 [
  {
+  "slug": "espanha-arraigo-meio-milhao",
+  "data": "2026-12-26",
+  "cat": "espanha",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Espanha: meio milhão tem residência por arraigo, e 68% já trabalha",
+  "ticker": "Espanha: 512.745 pessoas têm residência por arraigo; 68% em idade de trabalhar estão na Seguridad Social",
+  "chamada": "Dados oficiais mostram que a residência por arraigo cresceu 36,6% em um ano. Veja quais tipos são mais usados e em que setores essas pessoas trabalham.",
+  "corpo": [
+   "O **Observatório Permanente da Imigração** do Ministério da Inclusão da Espanha divulgou, em **21 de dezembro**, um balanço da **residência por arraigo**. Os números são de **30 de setembro de 2026**.",
+   "## O que dizem os números",
+   "- **512.745 pessoas** têm autorização de residência por arraigo em vigor, **36,6% a mais** que um ano antes.",
+   "- Delas, **343.468 estão inscritas na Seguridad Social**: são **68%** de quem tem idade para trabalhar, a taxa mais alta desde setembro de 2023.",
+   "- O número de inscritos cresceu **74%** em um ano.",
+   "- A idade média é de **36 anos**, e **45% são mulheres**.",
+   "## Quais tipos de arraigo são mais usados",
+   "- **Familiar**: 46% do total.",
+   "- **Sociolaboral**: 35%. É o que tem mais gente trabalhando: **88%** estão inscritos na Seguridad Social.",
+   "- **Social**: 8%.",
+   "- **Socioformativo** (para quem estuda): 7%, com **70%** já inscritos.",
+   "- Os outros 5% somam formação, laboral e **segunda oportunidade** (cerca de 2.665 pessoas, segundo a agência EFE).",
+   "## Onde essas pessoas trabalham",
+   "- **Hotelaria e restaurantes** (18%), **construção** (14%), **serviços administrativos e auxiliares** (13%), **trabalho em casas de família** (12%) e **comércio** (11%).",
+   "- **42%** têm contrato **indefinido de tempo integral** e 23% indefinido de meio período.",
+   "- As nacionalidades que mais aparecem são **Colômbia** (28%), **Marrocos** (15%) e **Peru** (10%). O balanço **não traz números de brasileiros**.",
+   "## Por que importa",
+   "- O arraigo é hoje uma das **principais portas** para quem vive na Espanha sem papéis ou perdeu a autorização.",
+   "- Os dados mostram que a maioria de quem consegue o arraigo **entra no mercado formal**, o que pesa a favor da renovação no futuro.",
+   "## O que fazer agora",
+   "- Veja qual tipo de arraigo combina com a sua situação: **família**, **trabalho**, **estudo** ou **segunda oportunidade**.",
+   "- Junte desde já as provas de **tempo de permanência** na Espanha (como o **empadronamiento**).",
+   "- Use só os canais oficiais (**sede.administracionespublicas.gob.es** e **inclusion.gob.es**) e desconfie de quem promete aprovação garantida."
+  ],
+  "fontes": [
+   [
+    "Ministerio de Inclusión (OPI) – El 68% de las personas extranjeras con autorización de residencia por arraigo se incorporan al mercado laboral, 21/12/2026",
+    "https://www.inclusion.gob.es/w/el-68-de-las-personas-extranjeras-con-autorizacion-de-residencia-por-arraigo-se-incorporan-al-mercado-laboral"
+   ],
+   [
+    "EFE, via ABC Color – Medio millón de migrantes tiene permiso de residencia por arraigo en España, 21/12/2026",
+    "https://www.abc.com.py/internacionales/2026/12/21/medio-millon-de-migrantes-tiene-permiso-de-residencia-por-arraigo-en-espana/"
+   ],
+   [
+    "Vanguardia – Colombianos lideran cifra de migrantes con arraigo en España, 21/12/2026",
+    "https://www.vanguardia.com/colombia/2026/12/21/colombianos-lideran-cifra-de-migrantes-con-arraigo-en-espana/"
+   ]
+  ],
+  "capa": "capas/espanha-arraigo-meio-milhao.jpg"
+ },
+ {
   "slug": "plano-integracao-o-que-ja-vale",
   "data": "2026-12-25",
   "cat": "portugal",
