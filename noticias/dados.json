@@ -1,5 +1,64 @@
 [
  {
+  "slug": "espanha-correos-regularizacao-30-dezembro",
+  "data": "2026-12-27",
+  "cat": "espanha",
+  "selo": [
+   "warn",
+   "PRAZO"
+  ],
+  "urgente": true,
+  "titulo": "Espanha: Correos para de receber papéis da regularização no dia 30",
+  "ticker": "Espanha: Correos deixa de receber documentos da regularização extraordinária na quarta, 30/12",
+  "chamada": "Tem pedido de regularização em andamento e documentos a entregar? Os Correos recebem até quarta, 30/12. Depois, use a internet ou a Extranjería.",
+  "corpo": [
+   "As **110 agências dos Correos (os correios espanhóis)** que recebiam documentos da **regularização extraordinária** na Espanha param esse atendimento na **quarta-feira, 30 de dezembro**.",
+   "## O que muda",
+   "- O acordo entre a **Secretaria de Estado de Migrações** e os Correos **vence no dia 30**. Ele foi prorrogado por uma adenda publicada no **BOE** em outubro.",
+   "- Até lá, quem pediu a regularização entre **16 de abril e 30 de junho de 2026** pode levar documentos a essas agências, seja por conta própria, seja para responder a um **requerimiento** (pedido de documento da Extranjería).",
+   "- Os funcionários digitalizam os papéis, devolvem os originais e entregam um **comprovante com data e hora**.",
+   "- **Salvo nova prorrogação**, o serviço deixa de existir a partir de **31 de dezembro**.",
+   "## O que não muda",
+   "- O dia 30 **não reabre** a regularização. O prazo para pedir terminou em **30 de junho**, com **1.174.978 pedidos**.",
+   "- O prazo de cada **requerimiento** continua sendo o que está **na sua notificação**. Se ele vence antes do dia 30, **não espere**.",
+   "## Por que importa",
+   "- Quem não entrega o documento pedido no prazo corre o risco de ter o pedido **arquivado**.",
+   "- Muita gente ainda espera papéis do país de origem e contava com os Correos para entregar.",
+   "## O que fazer agora",
+   "- Veja se você tem **algum requerimiento pendente** e qual é o prazo.",
+   "- Se der, leve os documentos aos Correos **até quarta-feira, 30**.",
+   "- Depois disso, use o **Mercurio**, a sede eletrônica de Extranjería (**sede.administracionespublicas.gob.es**), que **não precisa de cita previa**. Também dá para ir a uma **oficina de extranjería**.",
+   "- Para acompanhar o pedido, use o serviço oficial **InfoExt2**. Desconfie de quem cobra para \"acelerar\" o processo."
+  ],
+  "fontes": [
+   [
+    "Infomigrante – Regularización extraordinaria: el 30 de diciembre finaliza la atención en las 110 oficinas de Correos, 27/12/2026",
+    "https://infomigrante.es/2026/12/27/regularizacion-extraordinaria-correos-fin-plazo-diciembre/"
+   ],
+   [
+    "CiberCuba – Regularización pendiente en España: Correos deja de recibir documentación el miércoles 30 de diciembre, 26/12/2026",
+    "https://www.cibercuba.com/noticias/2026-12-26-u1-e43231-s27061-nid349213-cubanos-regularizacion-pendiente-espana-correos-deja"
+   ],
+   [
+    "Directorio Cubano – Regularización en España: Correos deja de recibir documentos el 30 de diciembre, 26/12/2026",
+    "https://www.directoriocubano.info/emigracion/regularizacion-espana-correos-cierre-diciembre/"
+   ],
+   [
+    "BOE – Adenda ao convênio entre a Secretaría de Estado de Migraciones e Correos (BOE-A-2026-22584), 28/10/2026",
+    "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-22584"
+   ],
+   [
+    "Ministerio de Inclusión – El plazo de presentación para la regularización extraordinaria concluye con 1.174.978 solicitudes, 02/07/2026",
+    "https://www.inclusion.gob.es/w/el-plazo-de-presentacion-de-solicitud-para-la-regularizacion-extraordinaria-concluye-con-1.174.978-solicitudes-recibidas"
+   ],
+   [
+    "Sede electrónica – Mercurio (Extranjería)",
+    "https://sede.administracionespublicas.gob.es/pagina/index/directorio/mercurio2"
+   ]
+  ],
+  "capa": "capas/espanha-correos-regularizacao-30-dezembro.jpg"
+ },
+ {
   "slug": "espanha-arraigo-meio-milhao",
   "data": "2026-12-26",
   "cat": "espanha",
