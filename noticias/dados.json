@@ -1,5 +1,60 @@
 [
  {
+  "slug": "nacionalidade-regras-1-janeiro",
+  "data": "2026-12-28",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "ATUALIZAÇÃO"
+  ],
+  "urgente": false,
+  "titulo": "Nacionalidade: novas regras valem a partir de 1º de janeiro",
+  "ticker": "Nacionalidade: regulamento publicado no Diário da República entra em vigor em 1º de janeiro",
+  "chamada": "Vale a partir de 1º de janeiro: renda estável nos últimos 12 meses e provas pagas. As regras das provas ainda não saíram.",
+  "corpo": [
+   "O novo **Regulamento da Nacionalidade** (**Decreto-Lei n.º 234/2026**) foi publicado no **Diário da República em 18 de dezembro** e **entra em vigor em 1º de janeiro**. Ele põe em prática a nova Lei da Nacionalidade.",
+   "## O que muda",
+   "- **Renda estável:** quem pedir a nacionalidade por tempo de residência terá que provar **recursos estáveis e suficientes** nos **12 meses antes do pedido**.",
+   "- A referência é o valor da **portaria de meios de subsistência** usada para estrangeiros em Portugal.",
+   "- **Não contam** como renda os apoios sociais por **desemprego, insuficiência económica ou exclusão social**. E **declaração feita pela própria pessoa, sem documento, não é aceita**.",
+   "- **Provas:** será preciso um **certificado de aprovação** sobre **história, cultura e símbolos nacionais**, feito em escola pública em Portugal ou, no exterior, pelo **Instituto Camões**. Há ainda uma prova sobre **direitos e deveres** e a **organização política** do país.",
+   "- **Brasileiros não estão livres das provas.** Segundo o DN Brasil, ficam dispensados **só da prova de língua portuguesa**. As provas serão **pagas**.",
+   "- **Declaração de adesão:** o candidato assina e **lê em voz alta** uma declaração de adesão aos princípios democráticos, diante de um funcionário do **IRN**, de um **consulado** ou de outra entidade habilitada.",
+   "- **Filhos de estrangeiros nascidos em Portugal:** é preciso **declarar que quer ser português**, e um dos pais deve ter **residência legal há pelo menos 5 anos**. Residência **sem título** deixa de contar.",
+   "- Também passa a ser exigido **não estar sujeito a sanções (medidas restritivas) da ONU ou da União Europeia**.",
+   "## O que ainda falta",
+   "- O **formato das provas**, a **nota mínima**, o **conteúdo** e o **preço** vão sair em **portarias** que **ainda não foram publicadas**. **Não há prazo** conhecido.",
+   "- O **valor exato** de renda exigido não aparece nas notícias sobre o decreto.",
+   "- Na prática, segundo o DN Brasil, enquanto essas regras não saem, **os novos pedidos continuam parados**. Há advogados que interpretam o texto de outra forma, então **o tema ainda não está fechado**.",
+   "## Por que importa",
+   "- Quem planejava pedir a nacionalidade agora precisa olhar **o último ano de renda**, e não só o tempo de residência.",
+   "- Desemprego ou renda irregular nos 12 meses antes do pedido podem **atrapalhar**.",
+   "## O que fazer agora",
+   "- Guarde **recibos, contratos, declarações de IRS e extratos** dos últimos 12 meses.",
+   "- **Não pague** cursos que prometem \"as perguntas da prova\": o conteúdo oficial **ainda não existe**.",
+   "- Acompanhe só fontes oficiais: **Diário da República**, **justica.gov.pt** e o **IRN**. Vamos avisar aqui quando as portarias saírem."
+  ],
+  "fontes": [
+   [
+    "Diário da República – Decreto-Lei n.º 234/2026, de 18 de dezembro",
+    "https://diariodarepublica.pt/dr/detalhe/decreto-lei/234-2026-1206154012"
+   ],
+   [
+    "DN Brasil – Conhecidas as regras: desempregados e sem rendimentos estáveis por um ano ficam sem acesso à nacionalidade, 18/12/2026",
+    "https://dnbrasil.dn.pt/conhecidas-as-regras-desempregados-e-sem-rendimentos-estveis-por-um-ano-ficam-sem-acesso-nacionalidade-portuguesa"
+   ],
+   [
+    "Executive Digest (Lusa) – Novo regulamento da Nacionalidade entra em vigor dia 1 com regras mais restritivas, 18/12/2026",
+    "https://executivedigest.sapo.pt/novo-regulamento-da-nacionalidade-entra-em-vigor-dia-1-com-regras-mais-restritivas/"
+   ],
+   [
+    "Forbes Portugal (Lusa) – Novo regulamento da Nacionalidade entra em vigor dia 1, 19/12/2026",
+    "https://www.forbespt.com/novo-regulamento-da-nacionalidade-entra-em-vigor-dia-1-com-regras-mais-restritivas/"
+   ]
+  ],
+  "capa": "capas/nacionalidade-regras-1-janeiro.jpg"
+ },
+ {
   "slug": "espanha-correos-regularizacao-30-dezembro",
   "data": "2026-12-27",
   "cat": "espanha",
