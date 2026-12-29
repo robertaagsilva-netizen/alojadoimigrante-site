@@ -121,6 +121,10 @@ function fim(){
   h+='<div class="card dark"><h2>Cada caso de quem já está aqui é diferente</h2><p>Na consultoria eu olho a sua situação e te digo o caminho certo e a ordem dos passos, para você não perder tempo nem dinheiro.</p>'+
   '<a class="btn" data-c="cons" href="/consultoria/">Quero a minha consultoria</a></div>';
  }
+ var WA='34722758469';
+ var msg='Olá, Roberta! Fiz o teste: deu '+(pais=='pt'?'Portugal':'Espanha')+' e estou '+p+'% pronto(a). Quero saber o meu próximo passo.';
+ h+='<div class="card"><h2>Quer que a Roberta veja o seu resultado?</h2><p>Mande o seu resultado no WhatsApp e eu respondo com o próximo passo para o seu caso. É você que decide se quer mandar: não guardamos nenhum dado seu neste teste.</p>'+
+ '<a class="btn2" data-c="wa" href="https://wa.me/'+WA+'?text='+encodeURIComponent(msg)+'" target="_blank" rel="noopener">Mandar o meu resultado no WhatsApp</a></div>';
  h+='<button class="btn2" style="background:none;border:0;width:100%;font:inherit;font-weight:800;cursor:pointer" onclick="location.reload()">Refazer o teste</button>';
  $('res').innerHTML=h;$('res').className='';window.scrollTo(0,0);
  try{LC.conta('teste_fim_'+pais)}catch(e){}
