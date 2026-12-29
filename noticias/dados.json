@@ -1,5 +1,57 @@
 [
  {
+  "slug": "rendas-2027-aumento-2-56",
+  "data": "2026-12-29",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "Aluguel em 2027: senhorio pode subir até 2,56%. Veja as regras",
+  "ticker": "Rendas 2027: aumento anual máximo pela lei é de 2,56%, com carta e 30 dias de aviso",
+  "chamada": "A partir de 1º de janeiro, a atualização anual da renda pode chegar a 2,56%. Mas o senhorio precisa avisar por escrito, com pelo menos 30 dias.",
+  "corpo": [
+   "O **coeficiente de atualização das rendas para 2027** é **1,0256**, ou seja, um aumento de até **2,56%**. O valor foi fixado pelo **INE** no **Aviso n.º 24199/2026/2**, publicado no **Diário da República em 1º de outubro de 2026**, e vale para o **ano de 2027**.",
+   "## Como funciona",
+   "- O número segue a **inflação sem habitação** dos 12 meses até agosto. Em 2026 o limite foi **2,24%**.",
+   "- Conta simples: **renda atual × 1,0256**. Exemplo: uma renda de **800 euros** pode subir **20,48 euros**; uma de **1.000 euros** vai para **1.025,60 euros**.",
+   "- **O aumento não é automático.** O senhorio pode aplicar ou não, e escolher o mês.",
+   "- Se o **contrato tiver outra regra** de atualização combinada por escrito, vale o que está no contrato.",
+   "## O que o senhorio tem que cumprir",
+   "- Só pode atualizar **um ano depois do início do contrato** ou da **última atualização**.",
+   "- Tem que avisar **por escrito**, com **pelo menos 30 dias de antecedência**, dizendo a **renda nova**, o **coeficiente usado** e a **data** em que passa a valer.",
+   "- O aviso vai por **carta registada com aviso de receção**, ou é **entregue em mão** com o inquilino assinando uma cópia.",
+   "- Aumentos que ele não aplicou em anos anteriores podem ser somados depois, mas **só dentro de 3 anos**.",
+   "## Por que importa",
+   "- Muitos imigrantes alugam casa ou quarto e recebem pedidos de aumento sem saber o limite. **Acima de 2,56%, sem base no contrato, não é a atualização anual da lei.**",
+   "- Em 2027 também sobe para **1.000 euros** o limite de dedução das rendas no **IRS** (vale para o IRS entregue em 2028). Por isso, **peça sempre recibo de renda**.",
+   "## O que fazer agora",
+   "- Releia o **contrato** e veja se há cláusula própria de atualização.",
+   "- Se receber um aviso, **confira a conta** e a data. Se estiver errado, **conteste por escrito**.",
+   "- Guarde todos os **recibos** e cartas: servem para o IRS e também como **comprovante de morada** na AIMA."
+  ],
+  "fontes": [
+   [
+    "Cuatrecasas – Coeficiente de Atualização Anual das Rendas para 2027 (1/10/2026)",
+    "https://www.cuatrecasas.com/pt/portugal/imobiliario/art/coeficiente-atualizacao-anual-rendas-2027"
+   ],
+   [
+    "DECO PROteste – Rendas aumentam 2,56% em 2027 (6/10/2026)",
+    "https://www.deco.proteste.pt/dinheiro/arrendamento/noticias/rendas-aumentam-2-56-por-cento-2027"
+   ],
+   [
+    "RFM – Aumento das rendas em 2027: as regras que o senhorio tem de cumprir (8/10/2026)",
+    "https://rfm.pt/atualidade/23946/aumento-das-rendas-em-2027-quanto-podes-pagar-a-mais-e-as-regras-que-o-senhorio-tem-de-cumprir"
+   ],
+   [
+    "NCultura – O que muda no seu bolso em janeiro de 2027 (26/12/2026)",
+    "https://ncultura.pt/o-que-muda-no-seu-bolso-em-janeiro-2027/"
+   ]
+  ],
+  "capa": "capas/rendas-2027-aumento-2-56.jpg"
+ },
+ {
   "slug": "nacionalidade-regras-1-janeiro",
   "data": "2026-12-28",
   "cat": "portugal",
