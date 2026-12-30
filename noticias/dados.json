@@ -1,5 +1,60 @@
 [
  {
+  "slug": "fim-de-ano-aima-lojas-fechadas",
+  "data": "2026-12-30",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "SERVIÇO"
+  ],
+  "urgente": true,
+  "titulo": "Fim de ano: AIMA e Lojas do Cidadão fechadas dia 31 e dia 1º",
+  "ticker": "Dia 31 tem tolerância de ponto: AIMA e Lojas do Cidadão fechadas. Dia 1º é feriado",
+  "chamada": "Dia 31 tem tolerância de ponto no Estado e dia 1º é feriado. O que não resolver hoje fica para sexta, dia 2.",
+  "corpo": [
+   "O Governo concedeu **tolerância de ponto nos dias 24 e 31 de dezembro de 2026** aos trabalhadores da **administração direta do Estado** e dos **institutos públicos**. A regra está no **Despacho n.º 14950-A/2026**, publicado no **Diário da República em 10 de dezembro**.",
+   "## O que fecha",
+   "- **Quinta, 31 de dezembro:** segundo o DN Brasil, os **balcões da AIMA** e as **Lojas do Cidadão** não atendem.",
+   "- **Sexta, 1º de janeiro:** é **feriado nacional**. Quase tudo fecha, inclusive comércio e supermercados.",
+   "- **Consulado-Geral do Brasil em Lisboa:** segundo o DN Brasil, fechado nos dias **31 de dezembro e 1º de janeiro**, com **plantão só para emergências** (veja o número no site oficial do consulado).",
+   "- **Casa do Brasil de Lisboa:** atendimento suspenso, volta em **4 de janeiro**, segundo o DN Brasil.",
+   "## Como funciona",
+   "- A tolerância vale para os **serviços do Estado**. Serviços que, por **interesse público**, precisam funcionar (como as urgências) **continuam abertos**.",
+   "- **Não vale automaticamente para empresas privadas.** Se você trabalha no setor privado, o dia 31 é **dia normal de trabalho**, salvo decisão do patrão ou o que diz o seu contrato ou convenção coletiva.",
+   "- Câmaras municipais e regiões (Açores e Madeira) decidem por conta própria.",
+   "## Por que importa",
+   "- Quem tinha **agendamento na AIMA** ou em Loja do Cidadão no dia 31 deve **confirmar se foi remarcado**.",
+   "- **Prazos** que vencem nesses dias merecem atenção: não deixe para a última hora.",
+   "## O que fazer agora",
+   "- Se precisa resolver algo presencial, **hoje (30/12) é o último dia útil do ano** no Estado. Depois, só a partir de **sexta, 2 de janeiro**.",
+   "- Muita coisa se faz **online** e não fecha: **gov.pt**, Portal das Finanças e Segurança Social Direta.",
+   "- **Guarde os comprovantes** de pedidos e agendamentos. Bom Ano Novo! 🎆"
+  ],
+  "fontes": [
+   [
+    "Governo de Portugal – Tolerância de ponto a 24 e 31 de dezembro na Administração Pública (10/12/2026)",
+    "https://portugal.gov.pt/gc25/comunicacao/noticias/tolerancia-de-ponto-a-24-e-31-de-dezembro-na-administracao-publica"
+   ],
+   [
+    "Despacho n.º 14950-A/2026, DR n.º 238, Suplemento, Série II (10/12/2026)",
+    "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/legislacao/diplomas_legislativos/Documents/despacho-14950-a-2026.pdf"
+   ],
+   [
+    "DN Brasil – A saideira de 2026: o que abre e o que fecha na última semana do ano (29/12/2026)",
+    "https://dnbrasil.dn.pt/guia-do-imigrante/a-saideira-de-2026-confira-o-que-abre-o-que-fecha-nesta-ltima-semana-do-ano"
+   ],
+   [
+    "Notícias ao Minuto/Lusa – Governo dá tolerância de ponto a 24 e 31 de dezembro (10/12/2026)",
+    "https://www.noticiasaominuto.com/pais/3097082/governo-da-tolerancia-de-ponto-a-24-e-31-de-dezembro"
+   ],
+   [
+    "E-konomista – Tolerância de ponto a 24 e 31 de dezembro: e o setor privado? (10/12/2026)",
+    "https://www.e-konomista.pt/tolerancia-de-ponto-24-e-31-de-dezembro/"
+   ]
+  ],
+  "capa": "capas/fim-de-ano-aima-lojas-fechadas.jpg"
+ },
+ {
   "slug": "rendas-2027-aumento-2-56",
   "data": "2026-12-29",
   "cat": "portugal",
