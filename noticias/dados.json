@@ -1,5 +1,57 @@
 [
  {
+  "slug": "espanha-salario-minimo-1286-2027",
+  "data": "2026-12-31",
+  "cat": "espanha",
+  "selo": [
+   "info",
+   "ATUALIZAÇÃO"
+  ],
+  "urgente": true,
+  "titulo": "Espanha: salário mínimo sobe para 1.286 euros a partir de amanhã",
+  "ticker": "Espanha: salário mínimo passa a 1.286 euros por mês em 14 pagamentos a partir de 1º de janeiro",
+  "chamada": "O novo SMI vale desde 1º de janeiro de 2027: são 65 euros a mais por mês. Confira se o seu salário e a sua oferta de emprego estão em dia.",
+  "corpo": [
+   "O Governo da Espanha fixou o **salário mínimo interprofessional (SMI) de 2027** em **1.286 euros por mês**, ou **42,87 euros por dia**. A regra está no **Real Decreto 1013/2026, de 18 de novembro**, publicado no **BOE em 19 de novembro**, e **entra em vigor amanhã, 1º de janeiro de 2027**.",
+   "## O que mudou",
+   "- O SMI passa de **1.221 para 1.286 euros por mês** (em **14 pagamentos**), uma alta de **5,3%**: **65 euros a mais por mês**.",
+   "- No ano, ninguém pode ganhar menos de **18.004 euros brutos** por jornada completa. Quem recebe em 12 parcelas fica com cerca de **1.500 euros por mês**.",
+   "- **Contratos temporários de até 120 dias** na mesma empresa: mínimo de **60,88 euros por jornada**.",
+   "- **Empregadas domésticas que trabalham por hora**: mínimo de **10,06 euros por hora efetivamente trabalhada**.",
+   "## Como funciona",
+   "- O valor é **bruto** e vale para **jornada completa**. Quem trabalha meio período recebe a parte proporcional.",
+   "- O aumento vale **para todos os trabalhadores**, espanhóis ou estrangeiros, com contrato.",
+   "- Segundo a imprensa espanhola, uma mudança no IRPF faz com que **quem ganha o SMI não tenha retenção de imposto na folha** a partir de janeiro.",
+   "## Por que importa para imigrantes",
+   "- Segundo advogados de extranjería, nos pedidos de **arraigo com contrato**, a **oferta de emprego precisa garantir pelo menos o SMI**. Ofertas feitas com o valor antigo podem precisar ser **ajustadas** a partir de janeiro.",
+   "- Para **cidadão da UE com familiar brasileiro** (cartão de familiar comunitário), especialistas apontam que os meios econômicos são comparados com o SMI.",
+   "- Já a **reagrupação familiar** usa outro índice, o **IPREM**, que não muda com o SMI.",
+   "## O que fazer agora",
+   "- Confira a **folha de pagamento (nómina) de janeiro**: se você ganha o mínimo, o valor deve subir.",
+   "- Se vai pedir **arraigo** ou outra autorização com contrato, **verifique se o salário da oferta é de pelo menos 1.286 euros** (ou o proporcional, se for meio período).",
+   "- Em caso de dúvida, procure um **advogado de extranjería** ou o **sindicato**. Feliz Ano Novo! 🎆"
+  ],
+  "fontes": [
+   [
+    "BOE – Real Decreto 1013/2026, de 18 de novembro, que fixa o SMI para 2027 (19/11/2026)",
+    "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24189.pdf"
+   ],
+   [
+    "El Debate – Os três cambios que afetarão a sua nómina a partir de 1º de janeiro de 2027 (29/12/2026)",
+    "https://www.eldebate.com/economia/20261229/tres-cambios-afectaran-nomina-partir-1-enero-2027-cns_496274.html"
+   ],
+   [
+    "Demócrata – O BOE publica o decreto que sobe o SMI 5,3% em 2027 (19/11/2026)",
+    "https://www.democrata.es/economia/el-boe-publica-el-decreto-que-sube-el-smi-un-5-3-en-2027-hasta-1-286-euros-al-mes/"
+   ],
+   [
+    "Machelin Díaz Abogados – Subida do SMI a 1.286 euros: o que muda para extranjería e arraigos (27/11/2026)",
+    "https://machelindiaz.com/subida-smi-2027-extranjeria-arraigo/"
+   ]
+  ],
+  "capa": "capas/espanha-salario-minimo-1286-2027.jpg"
+ },
+ {
   "slug": "fim-de-ano-aima-lojas-fechadas",
   "data": "2026-12-30",
   "cat": "portugal",
