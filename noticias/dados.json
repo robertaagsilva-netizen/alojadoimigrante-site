@@ -844,7 +844,8 @@
     "https://portugal.gov.pt/gc25/comunicacao/noticias/governo-aumenta-salario-minimo-para-920-euros-em-2026"
    ]
   ],
-  "capa": "capas/salario-minimo-970-2027.jpg"
+  "capa": "capas/salario-minimo-970-2027.jpg",
+  "cta": "trabalho"
  },
  {
   "slug": "renovacao-aima-ate-marco-2027",
@@ -1236,7 +1237,8 @@
   ],
   "urgente": false,
   "link": "../checagens/cidadania-espanhola-2-anos.html",
-  "capa": "../checagens/capas/cidadania-espanhola-2-anos.jpg"
+  "capa": "../checagens/capas/cidadania-espanhola-2-anos.jpg",
+  "cta": "espanha"
  },
  {
   "slug": "manifestacao-habitacao-lisboa",
@@ -1353,7 +1355,8 @@
   ],
   "urgente": false,
   "link": "../checagens/brasileiros-em-portugal.html",
-  "capa": "../checagens/capas/brasileiros-em-portugal.jpg"
+  "capa": "../checagens/capas/brasileiros-em-portugal.jpg",
+  "cta": "trabalho"
  },
  {
   "slug": "fim-da-escala-6x1",

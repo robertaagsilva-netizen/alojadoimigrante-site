@@ -13,7 +13,8 @@ FILTROS = [("todas", "Todas"), ("portugal", "🇵🇹 Portugal"), ("espanha", "�
 CTA = {
     "portugal": ("Precisa de ajuda com a sua residência em Portugal?", "Na orientação de 30 minutos você sai com os próximos passos por escrito. Se não sair, devolvemos os 35 €.", "../consultoria/", "Quero a orientação · 35 €", "../checklist/", "Kit Residência Permanente · 9,90 €"),
     "espanha": ("Mora na Espanha e tem dúvidas sobre os papéis?", "Arraigo, NIE, nacionalidade: na orientação de 30 minutos você sai com o plano por escrito, com garantia.", "../consultoria/", "Quero a orientação · 35 €", "../calculadora.html", "Calculadora grátis de prazos"),
-    "brasil": ("Quer trabalhar em Portugal?", "Desde 31/07/2026 quem pede o visto de trabalho é a empresa. O Kit traz o seu currículo europeu feito por nós, a lista de empresas da sua área e o guia do visto e de golpes.", "../kit-brasil/", "Kit Trabalhar em Portugal · R$ 47", "../espanha-2027/", "Kit Espanha 2027 · R$ 49,90"),
+    "brasil": ("Pensando em sair do Brasil?", "Portugal ou Espanha? Escolha o kit do país que combina com você. Pagamento único e acesso na hora.", "../kit-brasil/", "Kit Trabalhar em Portugal · R$ 47", "../espanha-2027/", "Kit Espanha 2027 · R$ 49,90"),
+    "trabalho": ("Quer trabalhar em Portugal?", "Desde 31/07/2026 quem pede o visto de trabalho no Brasil é a empresa. O kit traz o seu currículo europeu feito por nós, a lista de empresas da sua área e o guia do visto e de golpes.", "../kit-brasil/", "Kit Trabalhar em Portugal · R$ 47", "../consultoria/", "Já mora em Portugal? Orientação · 35 €"),
 }
 CTA["mundo"] = CTA["checagem"] = CTA["portugal"]
 
@@ -246,7 +247,7 @@ its.forEach(function(i){var s=f==='todas'||i.dataset.cat===f;i.style.display=s?'
   <div class="meta" style="margin-bottom:18px">{selo(n)}<span class="cat">{CATN.get(n["cat"], "")}</span><span>{dlabel(n["data"])}</span></div>
   <p class="lede">{esc(n["chamada"])}</p>
   <div class="txt">{render_corpo(n["corpo"])}</div>
-  {cta_box(n["cat"], "art")}
+  {cta_box(n.get("cta", n["cat"]), "art")}
   <section class="src"><h2>Fontes</h2><ol>{fontes}</ol></section>
   <div class="share"><a class="btn gh" href="{wa}" target="_blank" rel="noopener" data-c="art_partilhar">Mandar para um amigo no WhatsApp</a></div>
   <p class="note">Informação atualizada em {dlabel(n["data"])}. As regras podem mudar: confirme sempre no site oficial antes de fazer o seu pedido.</p>
