@@ -1,5 +1,59 @@
 [
  {
+  "slug": "salario-minimo-970-promulgado",
+  "data": "2027-01-01",
+  "cat": "portugal",
+  "selo": [
+   "info",
+   "ATUALIZAÇÃO"
+  ],
+  "urgente": true,
+  "titulo": "Portugal: salário mínimo de 970 euros é promulgado para 2027",
+  "ticker": "Portugal: Presidente promulga salário mínimo de 970 euros para 2027; quem ganha até esse valor fica isento de IRS",
+  "chamada": "O aumento de 50 euros no salário mínimo recebeu o aval do Presidente da República. Veja quanto muda no bolso e o que conferir no recibo de janeiro.",
+  "corpo": [
+   "O Presidente da República **promulgou no dia 30 de dezembro** o diploma do Governo que sobe o **salário mínimo de 2027 para 970 euros brutos por mês**. Em dezembro contamos aqui que o valor ainda dependia desse passo. Agora **está confirmado**.",
+   "## O que mudou",
+   "- O salário mínimo passa de **920 para 970 euros brutos**: **mais 50 euros por mês**, para trabalho a tempo inteiro.",
+   "- O **Orçamento do Estado para 2027**, também promulgado, fixa o chamado **mínimo de existência em 13.580 euros por ano**. Na prática, segundo a imprensa, **quem ganha até 970 euros por mês fica isento de IRS**.",
+   "- O diploma ainda precisa sair no **Diário da República**. Até a publicação desta notícia, **não encontramos o texto publicado**, mas o valor previsto é para **janeiro de 2027**.",
+   "## Quanto cai na conta",
+   "- O valor de 970 euros é **bruto**. Quem ganha o mínimo desconta **11% para a Segurança Social**, então o valor líquido fica em torno de **863 euros**.",
+   "- Com **subsídios de férias e de Natal**, são 14 pagamentos no ano.",
+   "- Ganhar o salário mínimo **não dispensa automaticamente** a entrega da declaração de IRS, alerta a DECO.",
+   "## Por que importa para imigrantes",
+   "- Muitos brasileiros em Portugal recebem o salário mínimo, então o aumento chega **direto no contracheque**.",
+   "- O salário mínimo também é **referência para comprovar meios de subsistência** em vários pedidos junto da AIMA. Um valor maior pode mudar o que é exigido. Confirme sempre a regra do seu pedido.",
+   "## O que fazer agora",
+   "- No **recibo de vencimento de janeiro**, confira se o salário base é de **pelo menos 970 euros** (tempo inteiro) e se **não houve retenção de IRS** se você ganha até esse valor.",
+   "- Se o valor não subir, fale primeiro com o empregador. A **ACT** (Autoridade para as Condições do Trabalho) recebe queixas.",
+   "- Feliz 2027! 🎆"
+  ],
+  "fontes": [
+   [
+    "RTP/Lusa – Seguro promulga aumento do salário mínimo para 970 euros em 2027 (30/12/2026)",
+    "https://rtp.pt/noticias/economia/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027_n1788622"
+   ],
+   [
+    "Observador/Lusa – Seguro promulga aumento do salário mínimo para 970 euros em 2027 (30/12/2026)",
+    "https://observador.pt/2026/12/30/seguro-promulga-aumento-do-salario-minimo-para-970-euros-em-2027/"
+   ],
+   [
+    "DN/Lusa – Seguro promulga aumento do salário mínimo para 970 euros em 2027 (30/12/2026)",
+    "https://www.dn.pt/política/seguro-promulga-aumento-do-salrio-mnimo-para-970-euros-em-2027"
+   ],
+   [
+    "ECO – Quem ganha até 970 euros não vai pagar IRS em 2027 (08/10/2026)",
+    "https://eco.sapo.pt/2026/10/08/quem-ganha-ate-970-euros-nao-vai-pagar-irs-em-2027/"
+   ],
+   [
+    "DECO PROteste – Salário mínimo 2027: quais os valores (09/10/2026)",
+    "https://www.deco.proteste.pt/dinheiro/emprego/noticias/salario-minimo-2027-quais-valores"
+   ]
+  ],
+  "capa": "capas/salario-minimo-970-promulgado.jpg"
+ },
+ {
   "slug": "espanha-salario-minimo-1286-2027",
   "data": "2026-12-31",
   "cat": "espanha",
