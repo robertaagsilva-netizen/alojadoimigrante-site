@@ -46,6 +46,7 @@ li::before{content:"✓";color:var(--yel);font-weight:800}
     <label for="le">Seu melhor e-mail<input id="le" name="EMAIL" type="email" autocomplete="email" placeholder="voce@email.com" required></label>
     <input type="text" name="email_address_check" value="" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
     <label class="consent" for="lc"><input id="lc" type="checkbox" required><span>Aceito receber o kit e avisos da Loja do Imigrante por e-mail. Posso cancelar quando quiser. Ver a <a href="do-sonho-a-europa/privacidade.html">política de privacidade</a>.</span></label>
+    <label class="consent" for="lo"><input id="lo" type="checkbox"><span>Opcional: quero receber por e-mail ofertas da Loja do Imigrante sobre produtos e serviços pagos (ex.: kits e orientações). Posso cancelar quando quiser pelo link em cada e-mail.</span></label>
     <button type="submit" id="lbtn">Quero o e-book grátis</button>
     <div class="ok" id="lok" hidden></div>
   </form>
@@ -70,7 +71,7 @@ li::before{content:"✓";color:var(--yel);font-weight:800}
     if(!document.getElementById("lc").checked){ok.textContent="Marque a caixa de consentimento para receber o kit.";return;}
     btn.disabled=true; ok.textContent="A enviar…";
     var done=function(){ok.innerHTML='Pronto! O seu e-book está a abrir. Se não abrir, <a href="'+PDF+'" target="_blank" rel="noopener">clique aqui para baixar</a>.';window.location.href=PDF;};
-    var d=new URLSearchParams();d.append("EMAIL",email);d.append("email_address_check","");d.append("locale","pt");
+    var d=new URLSearchParams();d.append("EMAIL",email);d.append("email_address_check","");d.append("locale","pt");if(document.getElementById("lo").checked){d.append("OPT_IN","1");}
     try{fetch(ACTION,{method:"POST",mode:"no-cors",body:d}).then(done,done);}catch(e){done();}
   });
 })();
