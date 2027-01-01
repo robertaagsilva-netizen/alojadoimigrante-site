@@ -13,7 +13,7 @@ FILTROS = [("todas", "Todas"), ("portugal", "🇵🇹 Portugal"), ("espanha", "�
 CTA = {
     "portugal": ("Precisa de ajuda com a sua residência em Portugal?", "Na orientação de 30 minutos você sai com os próximos passos por escrito. Se não sair, devolvemos os 35 €.", "../consultoria/", "Quero a orientação · 35 €", "../checklist/", "Kit Residência Permanente · 9,90 €"),
     "espanha": ("Mora na Espanha e tem dúvidas sobre os papéis?", "Arraigo, NIE, nacionalidade: na orientação de 30 minutos você sai com o plano por escrito, com garantia.", "../consultoria/", "Quero a orientação · 35 €", "../calculadora.html", "Calculadora grátis de prazos"),
-    "brasil": ("Pensando em sair do Brasil?", "O kit Espanha 2027 mostra qual visto serve para você, os documentos e quanto levar. Acesso na hora.", "../espanha-2027/", "Kit Espanha 2027 · R$ 49,90", "../pasta-visto/", "Pasta pronta para o visto de Portugal"),
+    "brasil": ("Quer trabalhar em Portugal?", "Desde 31/07/2026 quem pede o visto de trabalho é a empresa. O Kit traz o seu currículo europeu feito por nós, a lista de empresas da sua área e o guia do visto e de golpes.", "../kit-brasil/", "Kit Trabalhar em Portugal · R$ 47", "../espanha-2027/", "Kit Espanha 2027 · R$ 49,90"),
 }
 CTA["mundo"] = CTA["checagem"] = CTA["portugal"]
 
