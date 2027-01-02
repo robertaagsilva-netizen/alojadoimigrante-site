@@ -1,5 +1,61 @@
 [
  {
+  "slug": "etias-adiado-2027",
+  "data": "2027-01-02",
+  "cat": "mundo",
+  "selo": [
+   "info",
+   "EXPLICADO"
+  ],
+  "urgente": false,
+  "titulo": "ETIAS ainda não começou: previsão agora é de abril a junho",
+  "ticker": "ETIAS: autorização de viagem para a Europa ainda não começou; previsão agora é abril a junho de 2027",
+  "chamada": "A taxa de 20 euros para entrar na Europa ainda não é cobrada. Quem mora em Portugal ou na Espanha com título de residência não vai precisar.",
+  "corpo": [
+   "O **ETIAS** é a autorização eletrônica que brasileiros e outros cidadãos sem necessidade de visto vão ter de pedir **antes de viajar** para 30 países europeus. Ele estava previsto para o fim de 2026, mas **ainda não começou**. Hoje **ninguém consegue fazer o pedido**.",
+   "## O que mudou",
+   "- Um documento da **Comissão Europeia de 1º de dezembro de 2026** diz que a entrada em funcionamento do ETIAS está **prevista para o segundo trimestre de 2027**, ou seja, **entre abril e junho**.",
+   "- É uma **previsão, não uma data marcada**. A União Europeia diz que vai anunciar o início **com vários meses de antecedência**.",
+   "- O ETIAS já foi adiado várias vezes. O motivo apontado pela imprensa são os atrasos no novo controle de fronteira por **digitais e foto (EES)**.",
+   "## Como vai funcionar",
+   "- Pedido **online**, antes da viagem, para estadias curtas de **até 90 dias** (turismo, visita, negócios).",
+   "- Taxa de **20 euros**. Menores de 18 e maiores de 70 anos **não pagam**, mas também precisam pedir.",
+   "- Vale por **até 3 anos** ou até o passaporte vencer, o que acontecer primeiro.",
+   "- Nos **primeiros 6 meses** o pedido será **opcional**. Depois vem um **período de tolerância** de pelo menos 6 meses. Por isso, a imprensa calcula que a **obrigação geral** só chegue por volta do **fim de 2027**.",
+   "## Por que importa para imigrantes",
+   "- Quem **já mora** em Portugal ou na Espanha com **título de residência**, ou tem **visto nacional de longa duração**, **não precisa de ETIAS**, segundo o regulamento europeu citado pela imprensa. O mesmo vale para quem tem **cartão de familiar de cidadão da UE**.",
+   "- Quem **vem do Brasil como turista** ou para procurar trabalho, e **familiares que vêm visitar**, vão precisar quando o sistema estiver funcionando.",
+   "- Quem tem **dupla cidadania europeia** deve viajar com o **passaporte europeu**.",
+   "## O que fazer agora",
+   "- **Não pague nada agora.** Como ainda não há pedidos, **qualquer site que cobra pelo ETIAS hoje não é oficial**.",
+   "- Quando começar, use só o **site oficial da União Europeia** (travel-europe.europa.eu).",
+   "- Se o seu título de residência está vencido ou em renovação, **leve o comprovativo da renovação** nas viagens. Avisaremos aqui quando houver data oficial."
+  ],
+  "fontes": [
+   [
+    "tnews – ETIAS deverá entrar em vigor entre abril e junho de 2027 (22/12/2026)",
+    "https://tnews.pt/etias-nova-autorizacao-de-viagem-para-a-europa-devera-entrar-em-vigor-entre-abril-e-junho-de-2027/"
+   ],
+   [
+    "Infomigrante – Aplazado el ETIAS: Europa prevé activarlo entre abril y junio de 2027 (28/12/2026)",
+    "https://infomigrante.es/2026/12/28/etias-aplazado-2027-nueva-fecha-viajar-europa-latinoamericanos/"
+   ],
+   [
+    "Travel Daily News – ETIAS launch planned for Q2 2027 (23/12/2026)",
+    "https://www.traveldailynews.com/regional-news/europe/etias-launch-2027/"
+   ],
+   [
+    "SchengenVisaInfo – ETIAS has no launch date after years of delays (atualizado 28/12/2026)",
+    "https://schengenvisainfo.com/news/etias-has-no-launch-date-after-years-of-delays/"
+   ],
+   [
+    "União Europeia – site oficial do ETIAS",
+    "https://travel-europe.europa.eu/etias_en"
+   ]
+  ],
+  "capa": "capas/etias-adiado-2027.jpg"
+ },
+ {
   "slug": "salario-minimo-970-promulgado",
   "data": "2027-01-01",
   "cat": "portugal",
